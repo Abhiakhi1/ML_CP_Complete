@@ -1,0 +1,27 @@
+timestamp,player_id,team,position,is_starter,estimated_minutes
+2025-10-24T10:26:50.961951,99 Donnarumma,Paris Saint-Germain,Goalkeeper,True,90
+2025-10-24T10:26:50.961983,29 Pembele,Paris Saint-Germain,Defender,True,90
+2025-10-24T10:26:50.961998,4 Ramos,Paris Saint-Germain,Defender,True,90
+2025-10-24T10:26:50.962008,3 Kimpembe,Paris Saint-Germain,Defender,True,90
+2025-10-24T10:26:50.962016,25 Nuno Mendes,Paris Saint-Germain,Defender,True,90
+2025-10-24T10:26:50.962023,17 Vitinha,Paris Saint-Germain,Midfielder,True,90
+2025-10-24T10:26:50.962030,6 Verratti,Paris Saint-Germain,Midfielder,True,90
+2025-10-24T10:26:50.962036,8 Ruiz,Paris Saint-Germain,Midfielder,True,90
+2025-10-24T10:26:50.962042,30 Messi,Paris Saint-Germain,Forward,True,90
+2025-10-24T10:26:50.962049,7 Mbappé,Paris Saint-Germain,Forward,True,90
+2025-10-24T10:26:50.962055,10 Neymar,Paris Saint-Germain,Forward,True,50
+2025-10-24T10:26:50.962062,14 Bernat,Paris Saint-Germain,Defender,False,40
+2025-10-24T10:26:50.962069,28 Soler,Paris Saint-Germain,Midfielder,False,10
+2025-10-24T10:26:50.962089,31 Bitshiabu,Paris Saint-Germain,Defender,False,10
+2025-10-24T10:26:50.962097,33 Zaïre-Emery,Paris Saint-Germain,Midfielder,False,10
+2025-10-24T10:26:50.962103,30 Chevalier,LOSC Lille,Goalkeeper,True,90
+2025-10-24T10:26:50.962109,18 Diakité,LOSC Lille,Defender,True,90
+2025-10-24T10:26:50.962115,6 Fonte,LOSC Lille,Defender,True,90
+2025-10-24T10:26:50.962121,3 Djalo,LOSC Lille,Defender,True,90
+2025-10-24T10:26:50.962133,20 Angel Gomes,LOSC Lille,Midfielder,True,90
+2025-10-24T10:26:50.962140,21 Andre,LOSC Lille,Midfielder,True,90
+2025-10-24T10:26:50.962146,28 Andre Gomes,LOSC Lille,Midfielder,True,90
+2025-10-24T10:26:50.962152,10 Cabella,LOSC Lille,Midfielder,True,90
+2025-10-24T10:26:50.962158,7 Bamba,LOSC Lille,Forward,True,90
+2025-10-24T10:26:50.962164,22 Weah,LOSC Lille,Forward,True,90
+2025-10-24T10:26:50.962171,9 David,LOSC Lille,Forward,True,90

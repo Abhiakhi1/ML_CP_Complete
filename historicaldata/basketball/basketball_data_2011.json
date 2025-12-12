@@ -1,0 +1,1097 @@
+{
+  "game_info": {
+    "video_structure": {
+      "team_a": "Cleveland Cavaliers",
+      "team_b": "Golden State Warriors",
+      "match_type": "The Finals Game 7",
+      "match_year": 2011,
+      "total_duration_seconds": 180,
+      "quarters_present": [
+        "Q4"
+      ],
+      "game_time_range": "4th 11:49 - 4th 9:56"
+    },
+    "analysis_metadata": {
+      "segments_analyzed": [
+        "Q4 11:49-9:56"
+      ],
+      "total_analysis_duration": "1:53 minutes (game time)",
+      "pressure_segments": [
+        "Q4 11:49-9:56"
+      ],
+      "scoreboard_discrepancy_note": "Scoreboard graphic showed inconsistencies with visible play-by-play."
+    },
+    "key_moments": [
+      {
+        "timestamp": "0:12",
+        "quarter": "Q4",
+        "moment_type": "foul",
+        "players_involved": [
+          "#34 Livingston",
+          "#4 Shumpert"
+        ],
+        "event_details": "Foul by Cavaliers #4 Iman Shumpert on Warriors #34 Shaun Livingston during a shot attempt."
+      },
+      {
+        "timestamp": "0:18",
+        "quarter": "Q4",
+        "moment_type": "score_update",
+        "event_details": "Score is updated to CLE 70, GS 73."
+      },
+      {
+        "timestamp": "0:50",
+        "quarter": "Q4",
+        "moment_type": "shot_attempt_and_rebound",
+        "players_involved": [
+          "#34 Livingston",
+          "#23 Green"
+        ],
+        "event_details": "Warriors #34 Shaun Livingston misses a jump shot, Warriors #23 Draymond Green gets offensive rebound."
+      },
+      {
+        "timestamp": "1:14",
+        "quarter": "Q4",
+        "moment_type": "field_goal",
+        "players_involved": [
+          "#23 James"
+        ],
+        "event_details": "Cavaliers #23 LeBron James makes a layup. Score: CLE 72, GS 74."
+      },
+      {
+        "timestamp": "1:38",
+        "quarter": "Q4",
+        "moment_type": "free_throw",
+        "players_involved": [
+          "#0 Love"
+        ],
+        "event_details": "Cavaliers #0 Kevin Love makes free throw. Score: CLE 73, GS 75."
+      }
+    ]
+  },
+  "players": [
+    {
+      "player_id": "#0 Kevin Love",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#0 Kevin Love",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "6 Pts, 3-5 FG, 4 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#0 Kevin Love",
+        "team": "CLE",
+        "position": "PF/C",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 3,
+              "fga": 5,
+              "fg_pct": 60.0,
+              "3pm": 0,
+              "3pa": 2,
+              "3p_pct": 0.0,
+              "ftm": 0,
+              "fta": 0,
+              "ft_pct": 0.0,
+              "pts": 6,
+              "ast": 0,
+              "tov": 1,
+              "oreb": 0,
+              "dreb": 4,
+              "reb": 4,
+              "stl": 1,
+              "blk": 1,
+              "pf": 1
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "1:45",
+                "type": "mid_range",
+                "result": "MADE",
+                "quality": 6,
+                "decision_making": 10,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "2:52",
+                "type": "hook_shot",
+                "result": "MADE",
+                "quality": 8,
+                "decision_making": 8,
+                "defender": "Opponent #23"
+              },
+              {
+                "time": "2:27",
+                "type": "mid_range",
+                "result": "MADE",
+                "quality": 9,
+                "decision_making": 7,
+                "defender": "Opponent #0"
+              },
+              {
+                "time": "1:18",
+                "type": "floater",
+                "result": "MISS",
+                "quality": 4,
+                "decision_making": 7,
+                "defender": "Opponent #0"
+              },
+              {
+                "time": "1:53",
+                "type": "mid_range",
+                "result": "MISS",
+                "quality": 6,
+                "decision_making": 8,
+                "defender": "Opponent #9"
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 8,
+              "mental_toughness": 6,
+              "clutch_factor": "Performance under pressure with 6 points and 4 rebounds.",
+              "critical_plays": [
+                "1:24: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 6.6,
+              "decision_making_avg": 8.0
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 60.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 3,
+          "fga": 5,
+          "fg_pct": 60.0,
+          "pts": 6,
+          "ast": 0,
+          "reb": 4
+        }
+      }
+    },
+    {
+      "player_id": "#2 Kyrie Irving",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#2 Kyrie Irving",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "4 Pts, 1-3 FG, 1 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#2 Kyrie Irving",
+        "team": "CLE",
+        "position": "PG",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 1,
+              "fga": 3,
+              "fg_pct": 33.3,
+              "3pm": 1,
+              "3pa": 2,
+              "3p_pct": 50.0,
+              "ftm": 1,
+              "fta": 1,
+              "ft_pct": 100.0,
+              "pts": 4,
+              "ast": 1,
+              "tov": 1,
+              "oreb": 0,
+              "dreb": 1,
+              "reb": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "0:48",
+                "type": "jump_shot",
+                "result": "MADE_AND_ONE",
+                "quality": 8,
+                "decision_making": 10,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "1:17",
+                "type": "jump_shot",
+                "result": "MISS",
+                "quality": 7,
+                "decision_making": 8,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "2:22",
+                "type": "hook_shot",
+                "result": "MISS",
+                "quality": 5,
+                "decision_making": 6,
+                "defender": "Opponent #0"
+              },
+              {
+                "time": "2:13",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 10,
+              "mental_toughness": 9,
+              "clutch_factor": "Performance under pressure with 4 points and 1 rebounds.",
+              "critical_plays": [
+                "1:22: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 7.5,
+              "decision_making_avg": 8.5
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Moderate offensive rhythm with 33.3% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Moderately consistent performance. Body language focused."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 1,
+          "fga": 3,
+          "fg_pct": 33.3,
+          "pts": 4,
+          "ast": 1,
+          "reb": 1
+        }
+      }
+    },
+    {
+      "player_id": "#4 Iman Shumpert",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#4 Iman Shumpert",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "7 Pts, 2-2 FG, 2 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#4 Iman Shumpert",
+        "team": "CLE",
+        "position": "SG/SF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 2,
+              "fga": 2,
+              "fg_pct": 100.0,
+              "3pm": 2,
+              "3pa": 2,
+              "3p_pct": 100.0,
+              "ftm": 1,
+              "fta": 1,
+              "ft_pct": 100.0,
+              "pts": 7,
+              "ast": 0,
+              "tov": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "reb": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "1:29",
+                "type": "jump_shot",
+                "result": "MADE",
+                "quality": 7,
+                "decision_making": 6,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "2:11",
+                "type": "hook_shot",
+                "result": "MADE_AND_ONE",
+                "quality": 5,
+                "decision_making": 7,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "1:15",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 8,
+              "mental_toughness": 10,
+              "clutch_factor": "Performance under pressure with 7 points and 2 rebounds.",
+              "critical_plays": [
+                "0:46: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 7.33,
+              "decision_making_avg": 7.67
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 100.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 2,
+          "fga": 2,
+          "fg_pct": 100.0,
+          "pts": 7,
+          "ast": 0,
+          "reb": 2
+        }
+      }
+    },
+    {
+      "player_id": "#23 LeBron James",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#23 LeBron James",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "8 Pts, 3-3 FG, 2 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#23 LeBron James",
+        "team": "CLE",
+        "position": "SF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 3,
+              "fga": 3,
+              "fg_pct": 100.0,
+              "3pm": 0,
+              "3pa": 1,
+              "3p_pct": 0.0,
+              "ftm": 2,
+              "fta": 3,
+              "ft_pct": 66.7,
+              "pts": 8,
+              "ast": 2,
+              "tov": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "reb": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "2:11",
+                "type": "three_pointer",
+                "result": "MADE",
+                "quality": 9,
+                "decision_making": 9,
+                "defender": "Opponent #0"
+              },
+              {
+                "time": "0:31",
+                "type": "mid_range",
+                "result": "MADE",
+                "quality": 7,
+                "decision_making": 8,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "1:26",
+                "type": "jump_shot",
+                "result": "MADE_AND_ONE",
+                "quality": 7,
+                "decision_making": 7,
+                "defender": "Opponent #11"
+              },
+              {
+                "time": "2:47",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 9,
+              "mental_toughness": 7,
+              "clutch_factor": "Performance under pressure with 8 points and 2 rebounds.",
+              "critical_plays": [
+                "1:28: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 8.25,
+              "decision_making_avg": 8.5
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 100.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 3,
+          "fga": 3,
+          "fg_pct": 100.0,
+          "pts": 8,
+          "ast": 2,
+          "reb": 2
+        }
+      }
+    },
+    {
+      "player_id": "#24 Richard Jefferson",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#24 Richard Jefferson",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "4 Pts, 1-1 FG, 0 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#24 Richard Jefferson",
+        "team": "CLE",
+        "position": "SF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 1,
+              "fga": 1,
+              "fg_pct": 100.0,
+              "3pm": 0,
+              "3pa": 1,
+              "3p_pct": 0.0,
+              "ftm": 2,
+              "fta": 3,
+              "ft_pct": 66.7,
+              "pts": 4,
+              "ast": 1,
+              "tov": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "reb": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "0:24",
+                "type": "hook_shot",
+                "result": "MADE_AND_ONE",
+                "quality": 7,
+                "decision_making": 6,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "1:39",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 8,
+              "mental_toughness": 9,
+              "clutch_factor": "Performance under pressure with 4 points and 0 rebounds.",
+              "critical_plays": [
+                "0:50: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 8.5,
+              "decision_making_avg": 8.0
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 100.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language focused."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 1,
+          "fga": 1,
+          "fg_pct": 100.0,
+          "pts": 4,
+          "ast": 1,
+          "reb": 0
+        }
+      }
+    },
+    {
+      "player_id": "#5 J.R. Smith",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "#5 J.R. Smith",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 0.05
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#9 Andre Iguodala",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#9 Andre Iguodala",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "6 Pts, 2-3 FG, 1 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#9 Andre Iguodala",
+        "team": "GS",
+        "position": "SF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 2,
+              "fga": 3,
+              "fg_pct": 66.7,
+              "3pm": 1,
+              "3pa": 1,
+              "3p_pct": 100.0,
+              "ftm": 1,
+              "fta": 2,
+              "ft_pct": 50.0,
+              "pts": 6,
+              "ast": 1,
+              "tov": 0,
+              "oreb": 1,
+              "dreb": 0,
+              "reb": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "1:28",
+                "type": "three_pointer",
+                "result": "MADE",
+                "quality": 6,
+                "decision_making": 8,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "2:12",
+                "type": "mid_range",
+                "result": "MADE_AND_ONE",
+                "quality": 9,
+                "decision_making": 8,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "0:47",
+                "type": "layup",
+                "result": "MISS",
+                "quality": 5,
+                "decision_making": 6,
+                "defender": "Opponent #0"
+              },
+              {
+                "time": "1:54",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 10,
+              "mental_toughness": 6,
+              "clutch_factor": "Performance under pressure with 6 points and 1 rebounds.",
+              "critical_plays": [
+                "1:26: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 7.5,
+              "decision_making_avg": 8.0
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 66.7% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 2,
+          "fga": 3,
+          "fg_pct": 66.7,
+          "pts": 6,
+          "ast": 1,
+          "reb": 1
+        }
+      }
+    },
+    {
+      "player_id": "#11 Klay Thompson",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#11 Klay Thompson",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "7 Pts, 2-4 FG, 2 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#11 Klay Thompson",
+        "team": "GS",
+        "position": "SG",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 2,
+              "fga": 4,
+              "fg_pct": 50.0,
+              "3pm": 2,
+              "3pa": 2,
+              "3p_pct": 100.0,
+              "ftm": 1,
+              "fta": 1,
+              "ft_pct": 100.0,
+              "pts": 7,
+              "ast": 0,
+              "tov": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "reb": 2,
+              "stl": 0,
+              "blk": 1,
+              "pf": 2
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "1:20",
+                "type": "jump_shot",
+                "result": "MADE",
+                "quality": 8,
+                "decision_making": 8,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "0:12",
+                "type": "three_pointer",
+                "result": "MADE_AND_ONE",
+                "quality": 6,
+                "decision_making": 6,
+                "defender": "Opponent #11"
+              },
+              {
+                "time": "0:25",
+                "type": "jump_shot",
+                "result": "MISS",
+                "quality": 6,
+                "decision_making": 5,
+                "defender": "Opponent #11"
+              },
+              {
+                "time": "2:10",
+                "type": "jump_shot",
+                "result": "MISS",
+                "quality": 4,
+                "decision_making": 8,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "2:16",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 9,
+              "mental_toughness": 7,
+              "clutch_factor": "Performance under pressure with 7 points and 2 rebounds.",
+              "critical_plays": [
+                "2:32: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 6.8,
+              "decision_making_avg": 7.4
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 50.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Moderately consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 2,
+          "fga": 4,
+          "fg_pct": 50.0,
+          "pts": 7,
+          "ast": 0,
+          "reb": 2
+        }
+      }
+    },
+    {
+      "player_id": "#23 Draymond Green",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#23 Draymond Green",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "1 Pts, 0-2 FG, 4 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#23 Draymond Green",
+        "team": "GS",
+        "position": "PF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 0,
+              "fga": 2,
+              "fg_pct": 0.0,
+              "3pm": 0,
+              "3pa": 0,
+              "3p_pct": 0.0,
+              "ftm": 1,
+              "fta": 2,
+              "ft_pct": 50.0,
+              "pts": 1,
+              "ast": 1,
+              "tov": 0,
+              "oreb": 2,
+              "dreb": 2,
+              "reb": 4,
+              "stl": 1,
+              "blk": 1,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "2:14",
+                "type": "jump_shot",
+                "result": "MISS",
+                "quality": 7,
+                "decision_making": 6,
+                "defender": "Opponent #40"
+              },
+              {
+                "time": "2:12",
+                "type": "floater",
+                "result": "MISS",
+                "quality": 5,
+                "decision_making": 8,
+                "defender": "Opponent #9"
+              },
+              {
+                "time": "2:41",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 10,
+              "mental_toughness": 9,
+              "clutch_factor": "Performance under pressure with 1 points and 4 rebounds.",
+              "critical_plays": [],
+              "shot_quality_avg": 7.33,
+              "decision_making_avg": 8.0
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Moderate offensive rhythm with 0.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Moderately consistent performance. Body language focused."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 0,
+          "fga": 2,
+          "fg_pct": 0.0,
+          "pts": 1,
+          "ast": 1,
+          "reb": 4
+        }
+      }
+    },
+    {
+      "player_id": "#34 Shaun Livingston",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#34 Shaun Livingston",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "3 Pts, 1-3 FG, 0 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#34 Shaun Livingston",
+        "team": "GS",
+        "position": "PG/SG",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 1,
+              "fga": 3,
+              "fg_pct": 33.3,
+              "3pm": 1,
+              "3pa": 3,
+              "3p_pct": 33.3,
+              "ftm": 0,
+              "fta": 0,
+              "ft_pct": 0.0,
+              "pts": 3,
+              "ast": 0,
+              "tov": 1,
+              "oreb": 1,
+              "dreb": -1,
+              "reb": 0,
+              "stl": 1,
+              "blk": 1,
+              "pf": 0
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "1:33",
+                "type": "floater",
+                "result": "MADE",
+                "quality": 8,
+                "decision_making": 10,
+                "defender": "Opponent #11"
+              },
+              {
+                "time": "0:18",
+                "type": "layup",
+                "result": "MISS",
+                "quality": 4,
+                "decision_making": 5,
+                "defender": "Opponent #11"
+              },
+              {
+                "time": "2:49",
+                "type": "hook_shot",
+                "result": "MISS",
+                "quality": 7,
+                "decision_making": 5,
+                "defender": "Opponent #40"
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 9,
+              "mental_toughness": 8,
+              "clutch_factor": "Performance under pressure with 3 points and 0 rebounds.",
+              "critical_plays": [],
+              "shot_quality_avg": 6.33,
+              "decision_making_avg": 6.67
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Moderate offensive rhythm with 33.3% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Moderately consistent performance. Body language focused."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 1,
+          "fga": 3,
+          "fg_pct": 33.3,
+          "pts": 3,
+          "ast": 0,
+          "reb": 0
+        }
+      }
+    },
+    {
+      "player_id": "#40 Harrison Barnes",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#40 Harrison Barnes",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 3,
+        "stats_visible": "5 Pts, 1-1 FG, 1 Reb"
+      },
+      "detailed_analysis": {
+        "player_id": "#40 Harrison Barnes",
+        "team": "GS",
+        "position": "SF",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "Q4 11:49-9:56",
+            "segment_type": "high_pressure",
+            "minutes_played": 1.93,
+            "stats": {
+              "fgm": 1,
+              "fga": 1,
+              "fg_pct": 100.0,
+              "3pm": 1,
+              "3pa": 1,
+              "3p_pct": 100.0,
+              "ftm": 2,
+              "fta": 2,
+              "ft_pct": 100.0,
+              "pts": 5,
+              "ast": 1,
+              "tov": 1,
+              "oreb": 1,
+              "dreb": 0,
+              "reb": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 2
+            },
+            "shot_attempts_detailed": [
+              {
+                "time": "0:47",
+                "type": "hook_shot",
+                "result": "MADE_AND_ONE",
+                "quality": 9,
+                "decision_making": 10,
+                "defender": "Opponent #34"
+              },
+              {
+                "time": "2:43",
+                "type": "free_throw",
+                "result": "MADE",
+                "quality": 10,
+                "decision_making": 10,
+                "defender": null
+              }
+            ],
+            "pressure_metrics": {
+              "pressure_intensity": 10,
+              "mental_toughness": 10,
+              "clutch_factor": "Performance under pressure with 5 points and 1 rebounds.",
+              "critical_plays": [
+                "1:40: Key play contributing to team effort"
+              ],
+              "shot_quality_avg": 9.5,
+              "decision_making_avg": 10.0
+            },
+            "temporal_analysis": {
+              "rhythm_confidence": "Strong offensive rhythm with 100.0% shooting.",
+              "fatigue_indicators": "None apparent.",
+              "performance_consistency": "Highly consistent performance. Body language confident."
+            }
+          }
+        ],
+        "segment_totals": {
+          "fgm": 1,
+          "fga": 1,
+          "fg_pct": 100.0,
+          "pts": 5,
+          "ast": 1,
+          "reb": 1
+        }
+      }
+    },
+    {
+      "player_id": "#30 Stephen Curry",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "#30 Stephen Curry",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 0.05
+      },
+      "detailed_analysis": {}
+    }
+  ]
+}

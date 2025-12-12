@@ -1,0 +1,1323 @@
+{
+  "schema_version": "1.0.0",
+  "match_metadata": {
+    "match_id": "Paris Saint-Germain_LOSC Lille_20251025_211320",
+    "competition": "Ligue 1 Uber Eats",
+    "venue": "Parc des Princes",
+    "date": null,
+    "duration_seconds": 5700
+  },
+  "teams": {
+    "home": {
+      "name": "Paris Saint-Germain",
+      "score": 4,
+      "jersey": {
+        "colors": [
+          "dark blue",
+          "red",
+          "white"
+        ],
+        "pattern": "vertical stripe",
+        "shorts": "white"
+      }
+    },
+    "away": {
+      "name": "LOSC Lille",
+      "score": 3,
+      "jersey": {
+        "colors": [
+          "white",
+          "red",
+          "black"
+        ],
+        "pattern": "solid with accents",
+        "shorts": "white"
+      }
+    }
+  },
+  "players": [
+    {
+      "player_id": "player_99",
+      "jersey_number": 99,
+      "name": "Donnarumma",
+      "team": "Paris Saint-Germain",
+      "position": "GK",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_29",
+      "jersey_number": 29,
+      "name": "Pembele",
+      "team": "Paris Saint-Germain",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_4",
+      "jersey_number": 4,
+      "name": "Ramos",
+      "team": "Paris Saint-Germain",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_3",
+      "jersey_number": 3,
+      "name": "Kimpembe",
+      "team": "Paris Saint-Germain",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_25",
+      "jersey_number": 25,
+      "name": "Nuno Mendes",
+      "team": "Paris Saint-Germain",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_17",
+      "jersey_number": 17,
+      "name": "Vitinha",
+      "team": "Paris Saint-Germain",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 1,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.5
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_6",
+      "jersey_number": 6,
+      "name": "Verratti",
+      "team": "Paris Saint-Germain",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_8",
+      "jersey_number": 8,
+      "name": "Ruiz",
+      "team": "Paris Saint-Germain",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_30",
+      "jersey_number": 30,
+      "name": "Messi",
+      "team": "Paris Saint-Germain",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_7",
+      "jersey_number": 7,
+      "name": "Mbappe",
+      "team": "Paris Saint-Germain",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 1,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_10",
+      "jersey_number": 10,
+      "name": "Neymar",
+      "team": "Paris Saint-Germain",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 47,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic/commentary",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_28",
+      "jersey_number": 28,
+      "name": "Soler",
+      "team": "Paris Saint-Germain",
+      "position": "MID",
+      "starter": false,
+      "minutes_played": 43,
+      "validation": {
+        "confidence": "medium",
+        "verification_source": "commentary/graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 2,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.5
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_30",
+      "jersey_number": 30,
+      "name": "Chevalier",
+      "team": "LOSC Lille",
+      "position": "GK",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_18",
+      "jersey_number": 18,
+      "name": "Diakité",
+      "team": "LOSC Lille",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 1,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_6",
+      "jersey_number": 6,
+      "name": "Fonte",
+      "team": "LOSC Lille",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_3",
+      "jersey_number": 3,
+      "name": "Djalo",
+      "team": "LOSC Lille",
+      "position": "DEF",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_20",
+      "jersey_number": 20,
+      "name": "Angel Gomes",
+      "team": "LOSC Lille",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_21",
+      "jersey_number": 21,
+      "name": "Andre",
+      "team": "LOSC Lille",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_28",
+      "jersey_number": 28,
+      "name": "Andre Gomes",
+      "team": "LOSC Lille",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 2,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.5
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_10",
+      "jersey_number": 10,
+      "name": "Cabella",
+      "team": "LOSC Lille",
+      "position": "MID",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_7",
+      "jersey_number": 7,
+      "name": "Bamba",
+      "team": "LOSC Lille",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 1,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_9",
+      "jersey_number": 9,
+      "name": "David",
+      "team": "LOSC Lille",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 1,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 7.5
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    },
+    {
+      "player_id": "player_22",
+      "jersey_number": 22,
+      "name": "Weah",
+      "team": "LOSC Lille",
+      "position": "FWD",
+      "starter": true,
+      "minutes_played": 90,
+      "validation": {
+        "confidence": "high",
+        "verification_source": "graphic",
+        "jersey_confirmed": true,
+        "name_confirmed": true
+      },
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0.0,
+        "key_passes": 0,
+        "dribbles": 0,
+        "dribbles_successful": 0,
+        "tackles": 0,
+        "tackles_won": 0,
+        "interceptions": 0,
+        "fouls_committed": 0,
+        "fouls_won": 0,
+        "rating": 6.0
+      },
+      "pressure_performance": {
+        "situations_faced": 0,
+        "composure_rating": 0.0,
+        "successful_actions": 0,
+        "errors_under_pressure": 0,
+        "clutch_moments": []
+      }
+    }
+  ],
+  "events": {
+    "goals": [
+      {
+        "event_id": "goal_1",
+        "timestamp": "00:32",
+        "minute": 12,
+        "player_id": "player_7",
+        "player_name": "Mbappe",
+        "team": "Paris Saint-Germain",
+        "assist_player_id": null,
+        "assist_player_name": null,
+        "type": "open_play",
+        "body_part": "right_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      {
+        "event_id": "goal_2",
+        "timestamp": "00:58",
+        "minute": 17,
+        "player_id": "player_10",
+        "player_name": "Neymar",
+        "team": "Paris Saint-Germain",
+        "assist_player_id": "player_17",
+        "assist_player_name": "Vitinha",
+        "type": "open_play",
+        "body_part": "right_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      {
+        "event_id": "goal_3",
+        "timestamp": "01:25",
+        "minute": 24,
+        "player_id": "player_18",
+        "player_name": "Diakité",
+        "team": "LOSC Lille",
+        "assist_player_id": "player_28",
+        "assist_player_name": "Andre Gomes",
+        "type": "header",
+        "body_part": "header",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      {
+        "event_id": "goal_4",
+        "timestamp": "02:00",
+        "minute": 58,
+        "player_id": "player_9",
+        "player_name": "David",
+        "team": "LOSC Lille",
+        "assist_player_id": null,
+        "assist_player_name": null,
+        "type": "penalty",
+        "body_part": "right_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      {
+        "event_id": "goal_5",
+        "timestamp": "02:17",
+        "minute": 69,
+        "player_id": "player_7",
+        "player_name": "Bamba",
+        "team": "LOSC Lille",
+        "assist_player_id": "player_20",
+        "assist_player_name": "Angel Gomes",
+        "type": "open_play",
+        "body_part": "right_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 2,
+          "away": 3
+        }
+      },
+      {
+        "event_id": "goal_6",
+        "timestamp": "02:45",
+        "minute": 87,
+        "player_id": "player_7",
+        "player_name": "Mbappe",
+        "team": "Paris Saint-Germain",
+        "assist_player_id": "player_14",
+        "assist_player_name": "Bernat",
+        "type": "open_play",
+        "body_part": "right_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 3,
+          "away": 3
+        }
+      },
+      {
+        "event_id": "goal_7",
+        "timestamp": "03:13",
+        "minute": 95,
+        "player_id": "player_30",
+        "player_name": "Messi",
+        "team": "Paris Saint-Germain",
+        "assist_player_id": null,
+        "assist_player_name": null,
+        "type": "free_kick",
+        "body_part": "left_foot",
+        "score_before": {
+          "home": 0,
+          "away": 0
+        },
+        "score_after": {
+          "home": 4,
+          "away": 3
+        }
+      }
+    ],
+    "fouls": [
+      {
+        "event_id": "foul_1",
+        "timestamp": "01:50",
+        "minute": 58,
+        "player_id": "player_6",
+        "player_name": "Verratti",
+        "team": "Paris Saint-Germain",
+        "type": "dangerous",
+        "card": "yellow"
+      },
+      {
+        "event_id": "foul_2",
+        "timestamp": "03:03",
+        "minute": 95,
+        "player_id": "player_21",
+        "player_name": "Andre",
+        "team": "LOSC Lille",
+        "type": "tactical",
+        "card": "yellow"
+      }
+    ],
+    "cards": [
+      {
+        "event_id": "card_1",
+        "timestamp": "01:50",
+        "minute": 58,
+        "player_id": "player_6",
+        "player_name": "Verratti",
+        "team": "Paris Saint-Germain",
+        "card_type": "yellow"
+      },
+      {
+        "event_id": "card_2",
+        "timestamp": "03:03",
+        "minute": 95,
+        "player_id": "player_21",
+        "player_name": "Andre",
+        "team": "LOSC Lille",
+        "card_type": "yellow"
+      }
+    ],
+    "substitutions": [
+      {
+        "event_id": "sub_1",
+        "timestamp": "01:50",
+        "minute": 47,
+        "team": "Paris Saint-Germain",
+        "player_off_id": "player_10",
+        "player_off_name": "Neymar",
+        "player_on_id": "player_28",
+        "player_on_name": "Soler"
+      }
+    ],
+    "pressure_moments": [
+      {
+        "event_id": "pressure_1",
+        "timestamp": "01:49",
+        "minute": 58,
+        "type": "penalty_situation",
+        "team_under_pressure": "Paris Saint-Germain",
+        "intensity": 8,
+        "score_situation": {
+          "home": 2,
+          "away": 1
+        },
+        "outcome": "penalty_awarded",
+        "key_players": [
+          {
+            "player_id": "player_6",
+            "jersey_number": 6
+          },
+          {
+            "player_id": "player_9",
+            "jersey_number": 9
+          }
+        ]
+      },
+      {
+        "event_id": "pressure_2",
+        "timestamp": "02:59",
+        "minute": 95,
+        "type": "late_game_drama",
+        "team_under_pressure": "LOSC Lille",
+        "intensity": 10,
+        "score_situation": {
+          "home": 3,
+          "away": 3
+        },
+        "outcome": "free_kick_awarded",
+        "key_players": [
+          {
+            "player_id": "player_30",
+            "jersey_number": 30
+          },
+          {
+            "player_id": "player_21",
+            "jersey_number": 21
+          }
+        ]
+      }
+    ]
+  },
+  "statistics": {
+    "team_home": {
+      "possession_pct": 0.0,
+      "pass_accuracy_pct": 0.0,
+      "shots": 0,
+      "shots_on_target": 0
+    },
+    "team_away": {
+      "possession_pct": 0.0,
+      "pass_accuracy_pct": 0.0,
+      "shots": 0,
+      "shots_on_target": 0
+    },
+    "match_totals": {
+      "total_goals": 7,
+      "total_fouls": 2,
+      "total_cards": 2,
+      "total_substitutions": 1,
+      "total_players": 23,
+      "total_pressure_moments": 2,
+      "avg_pressure_intensity": 9.0
+    }
+  },
+  "analysis_metadata": {
+    "analyzed_at": "2025-10-25T21:13:20.333954",
+    "segments_analyzed": [
+      {
+        "start": "00:21",
+        "end": "00:37",
+        "priority": "high",
+        "reason": "First goal of the match by Mbappe, individual brilliance.",
+        "players": [
+          7
+        ]
+      },
+      {
+        "start": "00:49",
+        "end": "01:04",
+        "priority": "high",
+        "reason": "Second goal for PSG by Neymar, extending the lead.",
+        "players": [
+          10,
+          17
+        ]
+      },
+      {
+        "start": "01:17",
+        "end": "01:39",
+        "priority": "medium",
+        "reason": "Lille pulls one goal back with a header from Diakité.",
+        "players": [
+          18,
+          28
+        ]
+      },
+      {
+        "start": "01:49",
+        "end": "01:56",
+        "priority": "high",
+        "reason": "Penalty awarded to Lille after a foul by Verratti.",
+        "players": [
+          6,
+          9
+        ]
+      },
+      {
+        "start": "01:57",
+        "end": "02:09",
+        "priority": "high",
+        "reason": "David converts the penalty, leveling the score for Lille.",
+        "players": [
+          9
+        ]
+      },
+      {
+        "start": "02:11",
+        "end": "02:29",
+        "priority": "high",
+        "reason": "Lille takes the lead with a goal from Bamba on a counter-attack.",
+        "players": [
+          7,
+          20
+        ]
+      },
+      {
+        "start": "02:32",
+        "end": "02:48",
+        "priority": "critical",
+        "reason": "Late equalizer by Mbappe, bringing PSG back into the game.",
+        "players": [
+          7,
+          14
+        ]
+      },
+      {
+        "start": "02:59",
+        "end": "03:10",
+        "priority": "critical",
+        "reason": "Last-minute free kick awarded to PSG in a dangerous position.",
+        "players": [
+          30,
+          21
+        ]
+      },
+      {
+        "start": "03:11",
+        "end": "03:26",
+        "priority": "critical",
+        "reason": "Messi scores the winning goal from a free kick in injury time.",
+        "players": [
+          30
+        ]
+      }
+    ],
+    "analysis_confidence": "high",
+    "video_source": "vid5.mp4"
+  }
+}

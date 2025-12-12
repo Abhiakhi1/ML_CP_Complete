@@ -1,0 +1,21 @@
+﻿player_id,player_name,team,position,confidence,minutes_estimated,goals,assists,shots,key_passes,successful_dribbles,tackles_won,interceptions,overall_rating,performance_consistency,highlight_moments,performance_in_pressure,performance_when_drawing
+#30,Chevalier,LOSC LILLE,Goalkeeper,high,90,1,0,1,0,0,0,0,9.5,excellent,0,10.0/10,9.5/10
+#10,Cabella,LOSC LILLE,Midfielder,high,90,1,0,1,0,0,0,0,8.0,good,0,7.0/10,N/A
+#7,Bamba,LOSC LILLE,Forward,high,90,1,0,1,0,0,0,0,8.0,good,0,7.0/10,8.0/10
+#9,David,LOSC LILLE,Forward,high,90,1,0,1,0,0,0,0,8.0,excellent,0,8.0/10,8.0/10
+#28,Andre Gomes,LOSC LILLE,Midfielder,high,90,0,2,0,0,0,0,0,7.8,excellent,0,8.0/10,8.0/10
+#17,Vitinha,PARIS SAINT-GERMAIN,Midfielder,high,90,0,1,0,0,0,0,0,7.5,good,0,7.0/10,N/A
+#18,Diakité,LOSC LILLE,Defender,high,90,1,0,1,0,0,0,0,7.0,good,0,7.0/10,N/A
+#6,Fonte,LOSC LILLE,Defender,high,90,0,0,0,0,0,0,0,4.0,poor,0,4.0/10,N/A
+#3,Djalo,LOSC LILLE,Defender,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#8,Ruiz,PARIS SAINT-GERMAIN,Midfielder,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#44,Ekitike,PARIS SAINT-GERMAIN,Forward,high,10,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#4,Ramos,PARIS SAINT-GERMAIN,Defender,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#22,Weah,LOSC LILLE,Defender,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#20,Angel Gomes,LOSC LILLE,Midfielder,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#99,Donnarumma,PARIS SAINT-GERMAIN,Goalkeeper,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#21,Andre,LOSC LILLE,Midfielder,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#25,Nuno Mendes,PARIS SAINT-GERMAIN,Defender,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#14,Bernat,PARIS SAINT-GERMAIN,Defender,high,40,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#29,Pembele,PARIS SAINT-GERMAIN,Defender,high,90,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A
+#33,Zaire-Emery,PARIS SAINT-GERMAIN,Midfielder,high,10,0,0,0,0,0,0,0,0.0,N/A,0,N/A,N/A

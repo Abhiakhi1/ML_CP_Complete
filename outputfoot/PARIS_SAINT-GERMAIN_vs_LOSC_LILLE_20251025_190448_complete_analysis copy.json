@@ -1,0 +1,1863 @@
+{
+  "match_information": {
+    "video_structure": {
+      "team_home": "PARIS SAINT-GERMAIN",
+      "team_away": "LOSC LILLE",
+      "team_home_jersey": {
+        "primary_colors": [
+          "dark blue",
+          "red",
+          "white"
+        ],
+        "pattern": "striped",
+        "sponsor": "QATAR AIRWAYS",
+        "shorts_color": "dark blue"
+      },
+      "team_away_jersey": {
+        "primary_colors": [
+          "white",
+          "red"
+        ],
+        "pattern": "solid",
+        "sponsor": "CAZOO",
+        "shorts_color": "white"
+      },
+      "competition": "Ligue 1 Uber Eats",
+      "match_date_visible": "Unknown",
+      "venue": "Parc des Princes",
+      "total_duration_seconds": 230,
+      "periods_detected": [
+        "First Half",
+        "Second Half"
+      ],
+      "stoppage_time_added": {
+        "first_half": 0,
+        "second_half": 5
+      },
+      "initial_score": {
+        "home": 0,
+        "away": 0
+      },
+      "final_score": {
+        "home": 4,
+        "away": 3
+      },
+      "match_officials": {
+        "referee_visible": true,
+        "var_usage_detected": false
+      }
+    },
+    "match_events": {
+      "goals_scored": [
+        {
+          "goal_number": 1,
+          "timestamp": "0:36",
+          "game_minute": "12'",
+          "period": "First Half",
+          "scorer_jersey_number": "#7",
+          "scorer_name": "Mbappé",
+          "scoring_team": "PARIS SAINT-GERMAIN",
+          "assist_by_jersey": null,
+          "assist_by_name": null,
+          "goal_type": "open_play",
+          "score_before": {
+            "home": 0,
+            "away": 0
+          },
+          "score_after": {
+            "home": 1,
+            "away": 0
+          },
+          "is_equalizer": false,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": true,
+          "body_part": "right_foot",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 2,
+          "timestamp": "0:58",
+          "game_minute": "17'",
+          "period": "First Half",
+          "scorer_jersey_number": "#10",
+          "scorer_name": "Neymar",
+          "scoring_team": "PARIS SAINT-GERMAIN",
+          "assist_by_jersey": "#17",
+          "assist_by_name": "Vitinha",
+          "goal_type": "open_play",
+          "score_before": {
+            "home": 1,
+            "away": 0
+          },
+          "score_after": {
+            "home": 2,
+            "away": 0
+          },
+          "is_equalizer": false,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": true,
+          "body_part": "right_foot",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 3,
+          "timestamp": "1:25",
+          "game_minute": "24'",
+          "period": "First Half",
+          "scorer_jersey_number": "#18",
+          "scorer_name": "Diakité",
+          "scoring_team": "LOSC LILLE",
+          "assist_by_jersey": "#28",
+          "assist_by_name": "Andre Gomes",
+          "goal_type": "header",
+          "score_before": {
+            "home": 2,
+            "away": 0
+          },
+          "score_after": {
+            "home": 2,
+            "away": 1
+          },
+          "is_equalizer": false,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": false,
+          "body_part": "header",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 4,
+          "timestamp": "1:59",
+          "game_minute": "58'",
+          "period": "Second Half",
+          "scorer_jersey_number": "#9",
+          "scorer_name": "David",
+          "scoring_team": "LOSC LILLE",
+          "assist_by_jersey": null,
+          "assist_by_name": null,
+          "goal_type": "penalty",
+          "score_before": {
+            "home": 2,
+            "away": 1
+          },
+          "score_after": {
+            "home": 2,
+            "away": 2
+          },
+          "is_equalizer": true,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": false,
+          "body_part": "right_foot",
+          "distance_from_goal_meters": 11,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 5,
+          "timestamp": "2:17",
+          "game_minute": "69'",
+          "period": "Second Half",
+          "scorer_jersey_number": "#7",
+          "scorer_name": "Bamba",
+          "scoring_team": "LOSC LILLE",
+          "assist_by_jersey": "#28",
+          "assist_by_name": "Andre Gomes",
+          "goal_type": "open_play",
+          "score_before": {
+            "home": 2,
+            "away": 2
+          },
+          "score_after": {
+            "home": 2,
+            "away": 3
+          },
+          "is_equalizer": false,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": true,
+          "body_part": "right_foot",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 6,
+          "timestamp": "2:45",
+          "game_minute": "87'",
+          "period": "Second Half",
+          "scorer_jersey_number": "#7",
+          "scorer_name": "Mbappé",
+          "scoring_team": "PARIS SAINT-GERMAIN",
+          "assist_by_jersey": "#14",
+          "assist_by_name": "Bernat",
+          "goal_type": "open_play",
+          "score_before": {
+            "home": 2,
+            "away": 3
+          },
+          "score_after": {
+            "home": 3,
+            "away": 3
+          },
+          "is_equalizer": true,
+          "is_winning_goal": false,
+          "is_go_ahead_goal": false,
+          "body_part": "left_foot",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        },
+        {
+          "goal_number": 7,
+          "timestamp": "3:13",
+          "game_minute": "90'+5",
+          "period": "Second Half",
+          "scorer_jersey_number": "#30",
+          "scorer_name": "Messi",
+          "scoring_team": "PARIS SAINT-GERMAIN",
+          "assist_by_jersey": null,
+          "assist_by_name": null,
+          "goal_type": "free_kick",
+          "score_before": {
+            "home": 3,
+            "away": 3
+          },
+          "score_after": {
+            "home": 4,
+            "away": 3
+          },
+          "is_equalizer": false,
+          "is_winning_goal": true,
+          "is_go_ahead_goal": true,
+          "body_part": "left_foot",
+          "distance_from_goal_meters": null,
+          "buildup_passes": null,
+          "time_from_possession_seconds": null
+        }
+      ],
+      "fouls_and_cards": [
+        {
+          "timestamp": "1:50",
+          "game_minute": "58'",
+          "period": "Second Half",
+          "foul_by_jersey": "#6",
+          "foul_by_name": "Verratti",
+          "foul_by_team": "PARIS SAINT-GERMAIN",
+          "foul_on_jersey": null,
+          "foul_on_name": "Unknown Player",
+          "foul_type": "shirt_pull",
+          "card_given": "yellow",
+          "free_kick_awarded": false,
+          "location_on_pitch": "attacking_third"
+        },
+        {
+          "timestamp": "3:05",
+          "game_minute": "90'+5",
+          "period": "Second Half",
+          "foul_by_jersey": null,
+          "foul_by_name": "Unknown Player",
+          "foul_by_team": "LOSC LILLE",
+          "foul_on_jersey": "#30",
+          "foul_on_name": "Messi",
+          "foul_type": "professional",
+          "card_given": "yellow",
+          "free_kick_awarded": true,
+          "location_on_pitch": "attacking_third"
+        }
+      ],
+      "set_pieces": [
+        {
+          "timestamp": "1:20",
+          "game_minute": "24'",
+          "type": "corner",
+          "taken_by_team": "LOSC LILLE",
+          "taker_jersey": "#28",
+          "taker_name": "Andre Gomes",
+          "outcome": "goal",
+          "resulted_in_goal": true
+        },
+        {
+          "timestamp": "1:57",
+          "game_minute": "58'",
+          "type": "penalty",
+          "taken_by_team": "LOSC LILLE",
+          "taker_jersey": "#9",
+          "taker_name": "David",
+          "outcome": "goal",
+          "resulted_in_goal": true
+        },
+        {
+          "timestamp": "3:11",
+          "game_minute": "90'+5",
+          "type": "free_kick",
+          "taken_by_team": "PARIS SAINT-GERMAIN",
+          "taker_jersey": "#30",
+          "taker_name": "Messi",
+          "outcome": "goal",
+          "resulted_in_goal": true
+        }
+      ],
+      "substitutions": [
+        {
+          "timestamp": "1:50",
+          "game_minute": "50'",
+          "team": "PARIS SAINT-GERMAIN",
+          "player_off_jersey": "#10",
+          "player_off_name": "Neymar",
+          "player_on_jersey": "#14",
+          "player_on_name": "Bernat",
+          "reason_visible": "injury"
+        }
+      ],
+      "key_moments": [
+        {
+          "timestamp": "0:20-0:36",
+          "period": "First Half",
+          "moment_type": "goal",
+          "importance": "high",
+          "reason": "Mbappé opens the scoring with individual brilliance.",
+          "current_score": {
+            "home": 0,
+            "away": 0
+          },
+          "key_players_involved": [
+            "#7 Mbappé"
+          ],
+          "match_context": "Opening minutes"
+        },
+        {
+          "timestamp": "0:48-0:58",
+          "period": "First Half",
+          "moment_type": "goal",
+          "importance": "medium",
+          "reason": "Neymar extends PSG's lead with a team goal.",
+          "current_score": {
+            "home": 1,
+            "away": 0
+          },
+          "key_players_involved": [
+            "#10 Neymar",
+            "#17 Vitinha"
+          ],
+          "match_context": "Early dominance"
+        },
+        {
+          "timestamp": "1:17-1:25",
+          "period": "First Half",
+          "moment_type": "goal",
+          "importance": "high",
+          "reason": "Diakité pulls one back for Lille, signaling a comeback attempt.",
+          "current_score": {
+            "home": 2,
+            "away": 0
+          },
+          "key_players_involved": [
+            "#18 Diakité",
+            "#28 Andre Gomes"
+          ],
+          "match_context": "Lille's fightback begins"
+        },
+        {
+          "timestamp": "1:50-1:59",
+          "period": "Second Half",
+          "moment_type": "penalty_situation",
+          "importance": "critical",
+          "reason": "Verratti's foul leads to a penalty, which David converts to equalize.",
+          "current_score": {
+            "home": 2,
+            "away": 1
+          },
+          "key_players_involved": [
+            "#6 Verratti",
+            "#9 David"
+          ],
+          "match_context": "Lille equalizes, shifting momentum"
+        },
+        {
+          "timestamp": "2:11-2:17",
+          "period": "Second Half",
+          "moment_type": "goal",
+          "importance": "high",
+          "reason": "Bamba scores to give Lille the lead after a quick counter-attack.",
+          "current_score": {
+            "home": 2,
+            "away": 2
+          },
+          "key_players_involved": [
+            "#7 Bamba",
+            "#28 Andre Gomes"
+          ],
+          "match_context": "Lille completes comeback, takes the lead"
+        },
+        {
+          "timestamp": "2:30-2:45",
+          "period": "Second Half",
+          "moment_type": "goal",
+          "importance": "critical",
+          "reason": "Mbappé scores a late equalizer, bringing PSG back into the game.",
+          "current_score": {
+            "home": 2,
+            "away": 3
+          },
+          "key_players_involved": [
+            "#7 Mbappé",
+            "#14 Bernat"
+          ],
+          "match_context": "Late game drama, PSG comeback"
+        },
+        {
+          "timestamp": "2:59-3:13",
+          "period": "Second Half",
+          "moment_type": "goal",
+          "importance": "critical",
+          "reason": "Messi scores a stunning free-kick winner in stoppage time.",
+          "current_score": {
+            "home": 3,
+            "away": 3
+          },
+          "key_players_involved": [
+            "#30 Messi"
+          ],
+          "match_context": "Hollywood finish, decisive moment"
+        }
+      ],
+      "pressure_moments": [
+        {
+          "timestamp": "1:45-2:10",
+          "game_minute": "55'-60'",
+          "period": "Second Half",
+          "pressure_type": "penalty_situation",
+          "score_situation": {
+            "home": 2,
+            "away": 1
+          },
+          "team_under_pressure": "PARIS SAINT-GERMAIN",
+          "intensity_rating": 8,
+          "outcome": "goal_scored"
+        },
+        {
+          "timestamp": "2:30-3:23",
+          "game_minute": "85'-90'+5",
+          "period": "Second Half",
+          "pressure_type": "late_game_drama",
+          "score_situation": {
+            "home": 2,
+            "away": 3
+          },
+          "team_under_pressure": "PARIS SAINT-GERMAIN",
+          "intensity_rating": 10,
+          "outcome": "goal_scored"
+        }
+      ]
+    },
+    "tactical_observations": [
+      {
+        "period": "First Half",
+        "team": "PARIS SAINT-GERMAIN",
+        "formation_detected": "4-3-3",
+        "playing_style": "possession",
+        "key_tactical_changes": null
+      },
+      {
+        "period": "First Half",
+        "team": "LOSC LILLE",
+        "formation_detected": "4-2-3-1",
+        "playing_style": "counter_attack",
+        "key_tactical_changes": null
+      },
+      {
+        "period": "Second Half",
+        "team": "PARIS SAINT-GERMAIN",
+        "formation_detected": "4-3-3",
+        "playing_style": "attacking",
+        "key_tactical_changes": "Pushed higher up the pitch after falling behind, more direct play."
+      },
+      {
+        "period": "Second Half",
+        "team": "LOSC LILLE",
+        "formation_detected": "4-2-3-1",
+        "playing_style": "defensive_counter_attack",
+        "key_tactical_changes": "Defended deeper and looked for quick breaks after taking the lead."
+      }
+    ],
+    "focus_segments_analyzed": [
+      {
+        "start_time": "0:20",
+        "end_time": "0:36",
+        "period": "First Half",
+        "priority": "CRITICAL",
+        "reason": "First goal - detailed analysis needed",
+        "analysis_focus": [
+          "goal_buildup",
+          "individual_skill",
+          "defensive_error"
+        ],
+        "score_at_start": {
+          "home": 0,
+          "away": 0
+        },
+        "score_at_end": {
+          "home": 1,
+          "away": 0
+        },
+        "key_players": [
+          "#7 Mbappé"
+        ],
+        "context": "Opening minutes"
+      },
+      {
+        "start_time": "0:48",
+        "end_time": "0:58",
+        "period": "First Half",
+        "priority": "HIGH",
+        "reason": "Second goal - team play",
+        "analysis_focus": [
+          "passing_movement",
+          "finishing"
+        ],
+        "score_at_start": {
+          "home": 1,
+          "away": 0
+        },
+        "score_at_end": {
+          "home": 2,
+          "away": 0
+        },
+        "key_players": [
+          "#10 Neymar",
+          "#17 Vitinha"
+        ],
+        "context": "Early dominance"
+      },
+      {
+        "start_time": "1:17",
+        "end_time": "1:25",
+        "period": "First Half",
+        "priority": "HIGH",
+        "reason": "Lille's first goal - set piece",
+        "analysis_focus": [
+          "corner_delivery",
+          "header_technique",
+          "defensive_marking"
+        ],
+        "score_at_start": {
+          "home": 2,
+          "away": 0
+        },
+        "score_at_end": {
+          "home": 2,
+          "away": 1
+        },
+        "key_players": [
+          "#18 Diakité",
+          "#28 Andre Gomes"
+        ],
+        "context": "Lille's comeback begins"
+      },
+      {
+        "start_time": "1:50",
+        "end_time": "1:59",
+        "period": "Second Half",
+        "priority": "CRITICAL",
+        "reason": "Penalty goal - controversial decision and equalizer",
+        "analysis_focus": [
+          "foul_incident",
+          "penalty_execution"
+        ],
+        "score_at_start": {
+          "home": 2,
+          "away": 1
+        },
+        "score_at_end": {
+          "home": 2,
+          "away": 2
+        },
+        "key_players": [
+          "#6 Verratti",
+          "#9 David"
+        ],
+        "context": "Lille equalizes, shifting momentum"
+      },
+      {
+        "start_time": "2:11",
+        "end_time": "2:17",
+        "period": "Second Half",
+        "priority": "HIGH",
+        "reason": "Lille takes the lead - counter-attack",
+        "analysis_focus": [
+          "counter_attack_speed",
+          "finishing"
+        ],
+        "score_at_start": {
+          "home": 2,
+          "away": 2
+        },
+        "score_at_end": {
+          "home": 2,
+          "away": 3
+        },
+        "key_players": [
+          "#7 Bamba",
+          "#28 Andre Gomes"
+        ],
+        "context": "Lille completes comeback, takes the lead"
+      },
+      {
+        "start_time": "2:30",
+        "end_time": "2:45",
+        "period": "Second Half",
+        "priority": "CRITICAL",
+        "reason": "Mbappé's second goal - late equalizer",
+        "analysis_focus": [
+          "individual_skill",
+          "late_game_pressure"
+        ],
+        "score_at_start": {
+          "home": 2,
+          "away": 3
+        },
+        "score_at_end": {
+          "home": 3,
+          "away": 3
+        },
+        "key_players": [
+          "#7 Mbappé",
+          "#14 Bernat"
+        ],
+        "context": "Late game drama, PSG comeback"
+      },
+      {
+        "start_time": "2:59",
+        "end_time": "3:13",
+        "period": "Second Half",
+        "priority": "CRITICAL",
+        "reason": "Messi's free-kick winner - decisive moment",
+        "analysis_focus": [
+          "free_kick_technique",
+          "clutch_performance",
+          "late_game_drama"
+        ],
+        "score_at_start": {
+          "home": 3,
+          "away": 3
+        },
+        "score_at_end": {
+          "home": 4,
+          "away": 3
+        },
+        "key_players": [
+          "#30 Messi"
+        ],
+        "context": "Hollywood finish, decisive moment"
+      }
+    ],
+    "analysis_metadata": {
+      "segments_analyzed": [
+        "0:20-0:36",
+        "0:48-0:58",
+        "1:17-1:25",
+        "1:50-2:03",
+        "2:12-2:20",
+        "3:00-3:17"
+      ],
+      "total_analysis_duration_seconds": 60,
+      "analysis_depth": "focused"
+    }
+  },
+  "player_performances": [
+    {
+      "player_id": "#30",
+      "player_name": "Chevalier",
+      "team": "LOSC LILLE",
+      "position": "Goalkeeper",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "red"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "3:00-3:17",
+          "game_minute_range": "90'+3-90'+5",
+          "goals_and_assists": {
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "goal_details": [
+              {
+                "goal_number": 1,
+                "timestamp": "3:14",
+                "game_minute": "90'+5",
+                "goal_type": "free_kick",
+                "finish_quality": "world_class",
+                "difficulty_rating": 9
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 2,
+            "successful_passes": 0,
+            "pass_accuracy_pct": 0.0,
+            "total_shots": 1,
+            "shots_on_target": 1,
+            "dribbles_successful": 1,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 10,
+            "tactical_rating": 9,
+            "physical_rating": 7,
+            "mental_rating": 10
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 10,
+            "clutch_moments": [
+              "Scored winning free-kick in added time"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 9.5,
+            "impact_on_scoreline": "decisive",
+            "game_changing_actions": [
+              "Winning goal from free-kick"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 1,
+        "total_assists": 0,
+        "total_shots": 1,
+        "overall_rating": 9.5,
+        "performance_consistency": "excellent"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "9.5/10",
+        "performance_in_pressure_moments": "10.0/10"
+      }
+    },
+    {
+      "player_id": "#10",
+      "player_name": "Cabella",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "0:48-1:04",
+          "game_minute_range": "15'-20'",
+          "goals_and_assists": {
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "goal_details": [
+              {
+                "goal_number": 1,
+                "timestamp": "0:58",
+                "game_minute": "17'",
+                "goal_type": "open_play",
+                "finish_quality": "clinical",
+                "difficulty_rating": 6
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 4,
+            "successful_passes": 2,
+            "pass_accuracy_pct": 100.0,
+            "total_shots": 1,
+            "shots_on_target": 1,
+            "dribbles_successful": 1,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 8,
+            "tactical_rating": 7,
+            "physical_rating": 6,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 7,
+            "clutch_moments": []
+          },
+          "match_impact": {
+            "overall_performance_rating": 8.0,
+            "impact_on_scoreline": "positive",
+            "game_changing_actions": [
+              "Scored second goal"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 1,
+        "total_assists": 0,
+        "total_shots": 1,
+        "overall_rating": 8.0,
+        "performance_consistency": "good"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "N/A",
+        "performance_in_pressure_moments": "7.0/10"
+      }
+    },
+    {
+      "player_id": "#7",
+      "player_name": "Bamba",
+      "team": "LOSC LILLE",
+      "position": "Forward",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "2:12-2:29",
+          "game_minute_range": "67'-70'",
+          "goals_and_assists": {
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "goal_details": [
+              {
+                "goal_number": 3,
+                "timestamp": "2:18",
+                "game_minute": "69'",
+                "goal_type": "open_play",
+                "finish_quality": "clinical",
+                "difficulty_rating": 7
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 2,
+            "successful_passes": 0,
+            "pass_accuracy_pct": 0.0,
+            "total_shots": 1,
+            "shots_on_target": 1,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 7,
+            "tactical_rating": 7,
+            "physical_rating": 8,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 7,
+            "clutch_moments": [
+              "Scored go-ahead goal"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 8.0,
+            "impact_on_scoreline": "decisive",
+            "game_changing_actions": [
+              "Scored to take the lead"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 1,
+        "total_assists": 0,
+        "total_shots": 1,
+        "overall_rating": 8.0,
+        "performance_consistency": "good"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "8.0/10",
+        "performance_in_pressure_moments": "7.0/10"
+      }
+    },
+    {
+      "player_id": "#9",
+      "player_name": "David",
+      "team": "LOSC LILLE",
+      "position": "Forward",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "1:50-2:10",
+          "game_minute_range": "55'-60'",
+          "goals_and_assists": {
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "goal_details": [
+              {
+                "goal_number": 2,
+                "timestamp": "2:01",
+                "game_minute": "58'",
+                "goal_type": "penalty",
+                "finish_quality": "clinical",
+                "difficulty_rating": 8
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 1,
+            "successful_passes": 0,
+            "pass_accuracy_pct": 0.0,
+            "total_shots": 1,
+            "shots_on_target": 1,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 8,
+            "tactical_rating": 7,
+            "physical_rating": 7,
+            "mental_rating": 8
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 8,
+            "clutch_moments": [
+              "Converted penalty to equalize"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 8.0,
+            "impact_on_scoreline": "game_changing",
+            "game_changing_actions": [
+              "Equalizing penalty"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 1,
+        "total_assists": 0,
+        "total_shots": 1,
+        "overall_rating": 8.0,
+        "performance_consistency": "excellent"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "8.0/10",
+        "performance_in_pressure_moments": "8.0/10"
+      }
+    },
+    {
+      "player_id": "#28",
+      "player_name": "Andre Gomes",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "1:17-1:39",
+          "game_minute_range": "22'-25'",
+          "goals_and_assists": {
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "goal_details": [
+              {
+                "goal_number": 1,
+                "timestamp": "1:25",
+                "game_minute": "24'",
+                "goal_type": "corner_assist",
+                "finish_quality": "N/A",
+                "difficulty_rating": 6
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 2,
+            "successful_passes": 1,
+            "pass_accuracy_pct": 100.0,
+            "total_shots": 0,
+            "shots_on_target": 0,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 7,
+            "tactical_rating": 7,
+            "physical_rating": 6,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 7,
+            "clutch_moments": []
+          },
+          "match_impact": {
+            "overall_performance_rating": 7.5,
+            "impact_on_scoreline": "positive",
+            "game_changing_actions": [
+              "Assist for first goal"
+            ]
+          }
+        },
+        {
+          "timeframe": "2:12-2:29",
+          "game_minute_range": "67'-70'",
+          "goals_and_assists": {
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "goal_details": [
+              {
+                "goal_number": 3,
+                "timestamp": "2:18",
+                "game_minute": "69'",
+                "goal_type": "through_ball_assist",
+                "finish_quality": "N/A",
+                "difficulty_rating": 7
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 2,
+            "successful_passes": 1,
+            "pass_accuracy_pct": 100.0,
+            "total_shots": 0,
+            "shots_on_target": 0,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 7,
+            "tactical_rating": 8,
+            "physical_rating": 7,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 8,
+            "clutch_moments": [
+              "Assist for go-ahead goal"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 8.0,
+            "impact_on_scoreline": "decisive",
+            "game_changing_actions": [
+              "Assist for go-ahead goal"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 0,
+        "total_assists": 2,
+        "total_shots": 0,
+        "overall_rating": 7.8,
+        "performance_consistency": "excellent"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "8.0/10",
+        "performance_in_pressure_moments": "8.0/10"
+      }
+    },
+    {
+      "player_id": "#17",
+      "player_name": "Vitinha",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "0:48-1:04",
+          "game_minute_range": "15'-20'",
+          "goals_and_assists": {
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "goal_details": [
+              {
+                "goal_number": 2,
+                "timestamp": "0:58",
+                "game_minute": "17'",
+                "goal_type": "open_play",
+                "finish_quality": "N/A",
+                "difficulty_rating": 7
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 3,
+            "successful_passes": 3,
+            "pass_accuracy_pct": 100.0,
+            "total_shots": 0,
+            "shots_on_target": 0,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 7,
+            "tactical_rating": 7,
+            "physical_rating": 6,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 7,
+            "clutch_moments": []
+          },
+          "match_impact": {
+            "overall_performance_rating": 7.5,
+            "impact_on_scoreline": "positive",
+            "game_changing_actions": [
+              "Assist for second goal"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 0,
+        "total_assists": 1,
+        "total_shots": 0,
+        "overall_rating": 7.5,
+        "performance_consistency": "good"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "N/A",
+        "performance_in_pressure_moments": "7.0/10"
+      }
+    },
+    {
+      "player_id": "#18",
+      "player_name": "Diakité",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "1:17-1:39",
+          "game_minute_range": "22'-25'",
+          "goals_and_assists": {
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "goal_details": [
+              {
+                "goal_number": 1,
+                "timestamp": "1:25",
+                "game_minute": "24'",
+                "goal_type": "header_from_corner",
+                "finish_quality": "clinical",
+                "difficulty_rating": 6
+              }
+            ]
+          },
+          "key_stats": {
+            "total_touches": 1,
+            "successful_passes": 0,
+            "pass_accuracy_pct": 0.0,
+            "total_shots": 1,
+            "shots_on_target": 1,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 6,
+            "tactical_rating": 6,
+            "physical_rating": 7,
+            "mental_rating": 7
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 7,
+            "clutch_moments": [
+              "Scored first goal for Lille"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 7.0,
+            "impact_on_scoreline": "positive",
+            "game_changing_actions": [
+              "Scored to reduce deficit"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 1,
+        "total_assists": 0,
+        "total_shots": 1,
+        "overall_rating": 7.0,
+        "performance_consistency": "good"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "N/A",
+        "performance_in_pressure_moments": "7.0/10"
+      }
+    },
+    {
+      "player_id": "#6",
+      "player_name": "Fonte",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [
+        {
+          "timeframe": "1:50-1:56",
+          "game_minute_range": "55'-58'",
+          "goals_and_assists": {
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "goal_details": []
+          },
+          "key_stats": {
+            "total_touches": 1,
+            "successful_passes": 0,
+            "pass_accuracy_pct": 0.0,
+            "total_shots": 0,
+            "shots_on_target": 0,
+            "dribbles_successful": 0,
+            "tackles_won": 0
+          },
+          "ratings": {
+            "technical_rating": 6,
+            "tactical_rating": 5,
+            "physical_rating": 5,
+            "mental_rating": 4
+          },
+          "pressure_performance": {
+            "pressure_composure_rating": 4,
+            "clutch_moments": [
+              "Conceded penalty"
+            ]
+          },
+          "match_impact": {
+            "overall_performance_rating": 4.0,
+            "impact_on_scoreline": "negative",
+            "game_changing_actions": [
+              "Conceded penalty leading to equalizer"
+            ]
+          }
+        }
+      ],
+      "aggregated_statistics": {
+        "total_goals": 0,
+        "total_assists": 0,
+        "total_shots": 0,
+        "overall_rating": 4.0,
+        "performance_consistency": "poor"
+      },
+      "contextual_performance": {
+        "performance_when_drawing": "N/A",
+        "performance_in_pressure_moments": "4.0/10"
+      }
+    },
+    {
+      "player_id": "#3",
+      "player_name": "Djalo",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#8",
+      "player_name": "Ruiz",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#44",
+      "player_name": "Ekitike",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Forward",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 10,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#4",
+      "player_name": "Ramos",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#22",
+      "player_name": "Weah",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#20",
+      "player_name": "Angel Gomes",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#99",
+      "player_name": "Donnarumma",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Goalkeeper",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "green"
+          ],
+          "pattern": "solid",
+          "shorts_color": "green"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#21",
+      "player_name": "Andre",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "white",
+            "red"
+          ],
+          "pattern": "solid",
+          "sponsor": "CAZOO",
+          "shorts_color": "white"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#25",
+      "player_name": "Nuno Mendes",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#14",
+      "player_name": "Bernat",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 40,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#29",
+      "player_name": "Pembele",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    },
+    {
+      "player_id": "#33",
+      "player_name": "Zaire-Emery",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "confidence_level": "high",
+      "detection_summary": {
+        "jersey_pattern": {
+          "colors": [
+            "dark blue",
+            "red",
+            "white"
+          ],
+          "pattern": "striped",
+          "sponsor": "QATAR AIRWAYS",
+          "shorts_color": "dark blue"
+        },
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 10,
+        "quick_stats": {
+          "goals_detected": 0,
+          "assists_detected": 0
+        }
+      },
+      "detailed_performance_analysis": [],
+      "aggregated_statistics": {},
+      "contextual_performance": {}
+    }
+  ],
+  "team_analysis": [
+    {
+      "team": "PARIS SAINT-GERMAIN",
+      "tactical_setup": {
+        "formation": "4-3-3",
+        "playing_style": "possession_based_attacking"
+      },
+      "collective_performance": {
+        "possession_estimated_pct": 58,
+        "attacking_efficiency": "high",
+        "defensive_vulnerability": "high"
+      }
+    },
+    {
+      "team": "LOSC LILLE",
+      "tactical_setup": {
+        "formation": "4-2-3-1",
+        "playing_style": "counter_attacking_set_pieces"
+      },
+      "collective_performance": {
+        "possession_estimated_pct": 42,
+        "attacking_efficiency": "medium",
+        "defensive_resilience": "mixed"
+      }
+    }
+  ],
+  "match_narrative": {
+    "overall_match_quality": "excellent",
+    "entertainment_value": 9,
+    "momentum_shifts": [
+      {
+        "timestamp": "0:36",
+        "description": "PSG takes early lead (1-0)"
+      },
+      {
+        "timestamp": "0:58",
+        "description": "PSG extends lead (2-0)"
+      },
+      {
+        "timestamp": "1:25",
+        "description": "Lille pulls one back (2-1)"
+      },
+      {
+        "timestamp": "2:01",
+        "description": "Lille equalizes from penalty (2-2)"
+      },
+      {
+        "timestamp": "2:18",
+        "description": "Lille takes the lead (2-3)"
+      },
+      {
+        "timestamp": "2:46",
+        "description": "PSG equalizes late (3-3)"
+      },
+      {
+        "timestamp": "3:14",
+        "description": "PSG scores winning free-kick in added time (4-3)"
+      }
+    ]
+  },
+  "statistical_summary": {
+    "total_goals": 7,
+    "total_fouls": 2,
+    "total_players_detected": 20,
+    "total_players_analyzed": 8,
+    "yellow_cards": 2,
+    "red_cards": 0,
+    "pressure_moments_count": 2,
+    "set_pieces_count": 3,
+    "substitutions_count": 1,
+    "teams": [
+      "LOSC LILLE",
+      "PARIS SAINT-GERMAIN"
+    ],
+    "LOSC LILLE_stats": {
+      "goals": 3,
+      "fouls": 1,
+      "players_detected": 11,
+      "top_performer": "Chevalier",
+      "top_rating": 9.5
+    },
+    "PARIS SAINT-GERMAIN_stats": {
+      "goals": 4,
+      "fouls": 1,
+      "players_detected": 9,
+      "top_performer": "Vitinha",
+      "top_rating": 7.5
+    }
+  }
+}

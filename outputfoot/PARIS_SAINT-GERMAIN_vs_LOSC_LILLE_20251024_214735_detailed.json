@@ -1,0 +1,3978 @@
+{
+  "game_info": {
+    "video_structure": {
+      "team_a": "PARIS SAINT-GERMAIN",
+      "team_b": "LOSC LILLE",
+      "team_a_color": "Dark Blue",
+      "team_b_color": "White",
+      "match_type": "Ligue 1",
+      "total_duration_seconds": 232,
+      "periods_present": [
+        "First Half",
+        "Second Half"
+      ],
+      "game_time_range": "00:00-90:00+",
+      "initial_score": {
+        "team_a": 0,
+        "team_b": 0
+      },
+      "final_score": {
+        "team_a": 4,
+        "team_b": 3
+      }
+    },
+    "analysis_metadata": {
+      "segments_analyzed": [
+        "00:20 to 00:40 (First Half): First goal of the match by Mbappé",
+        "00:50 to 01:05 (First Half): Second goal for PSG by Neymar",
+        "01:17 to 01:39 (First Half): Lille scores their first goal",
+        "01:45 to 02:10 (Second Half): Neymar injury and Lille penalty to equalize",
+        "02:12 to 02:29 (Second Half): Lille takes the lead after being 2-0 down",
+        "02:30 to 02:58 (Second Half): Mbappé's late equalizer",
+        "02:59 to 03:35 (Second Half): Messi's match-winning free-kick in injury time"
+      ],
+      "total_analysis_duration": "Approximately 2 minutes 30 seconds of key action segments",
+      "match_score_progression": [
+        {
+          "time": "12'",
+          "score": {
+            "team_a": 1,
+            "team_b": 0
+          },
+          "scorer": "Mbappé"
+        },
+        {
+          "time": "17'",
+          "score": {
+            "team_a": 2,
+            "team_b": 0
+          },
+          "scorer": "Neymar"
+        },
+        {
+          "time": "24'",
+          "score": {
+            "team_a": 2,
+            "team_b": 1
+          },
+          "scorer": "Diakité"
+        },
+        {
+          "time": "58'",
+          "score": {
+            "team_a": 2,
+            "team_b": 2
+          },
+          "scorer": "David (PEN)"
+        },
+        {
+          "time": "69'",
+          "score": {
+            "team_a": 2,
+            "team_b": 3
+          },
+          "scorer": "Bamba"
+        },
+        {
+          "time": "87'",
+          "score": {
+            "team_a": 3,
+            "team_b": 3
+          },
+          "scorer": "Mbappé"
+        },
+        {
+          "time": "90'+5",
+          "score": {
+            "team_a": 4,
+            "team_b": 3
+          },
+          "scorer": "Messi"
+        }
+      ]
+    },
+    "goals_scored": [
+      {
+        "timestamp": "00:36",
+        "game_minute": "12'",
+        "period": "First Half",
+        "scorer_id": "#7",
+        "scorer_name": "Mbappé",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_id": null,
+        "assist_by_name": null,
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 0,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 1,
+          "team_b": 0
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot"
+      },
+      {
+        "timestamp": "01:00",
+        "game_minute": "17'",
+        "period": "First Half",
+        "scorer_id": "#10",
+        "scorer_name": "Neymar",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_id": "#17",
+        "assist_by_name": "Vitinha",
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 1,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 0
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot"
+      },
+      {
+        "timestamp": "01:28",
+        "game_minute": "24'",
+        "period": "First Half",
+        "scorer_id": "#18",
+        "scorer_name": "Diakité",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_id": "#28",
+        "assist_by_name": "Andre Gomes",
+        "goal_type": "header",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "is_winning_goal": false,
+        "body_part": "head"
+      },
+      {
+        "timestamp": "02:01",
+        "game_minute": "58'",
+        "period": "Second Half",
+        "scorer_id": "#9",
+        "scorer_name": "David",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_id": null,
+        "assist_by_name": null,
+        "goal_type": "penalty",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 2
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot"
+      },
+      {
+        "timestamp": "02:18",
+        "game_minute": "69'",
+        "period": "Second Half",
+        "scorer_id": "#7",
+        "scorer_name": "Bamba",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_id": "#28",
+        "assist_by_name": "Andre Gomes",
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 2
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 3
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot"
+      },
+      {
+        "timestamp": "02:46",
+        "game_minute": "87'",
+        "period": "Second Half",
+        "scorer_id": "#7",
+        "scorer_name": "Mbappé",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_id": "#14",
+        "assist_by_name": "Bernat",
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 3
+        },
+        "score_after": {
+          "team_a": 3,
+          "team_b": 3
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot"
+      },
+      {
+        "timestamp": "03:15",
+        "game_minute": "90'+5",
+        "period": "Second Half",
+        "scorer_id": "#30",
+        "scorer_name": "Messi",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_id": null,
+        "assist_by_name": null,
+        "goal_type": "free_kick",
+        "score_before": {
+          "team_a": 3,
+          "team_b": 3
+        },
+        "score_after": {
+          "team_a": 4,
+          "team_b": 3
+        },
+        "is_winning_goal": true,
+        "body_part": "left_foot"
+      }
+    ],
+    "key_moments": [
+      {
+        "timestamp": "00:36",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "Mbappé opens scoring",
+        "current_score": {
+          "team_a": 1,
+          "team_b": 0
+        }
+      },
+      {
+        "timestamp": "01:00",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "Neymar doubles the lead",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 0
+        }
+      },
+      {
+        "timestamp": "01:28",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "Diakité pulls one back for Lille",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 1
+        }
+      },
+      {
+        "timestamp": "01:50",
+        "period": "Second Half",
+        "moment_type": "injury",
+        "reason": "Neymar leaves the field injured",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 1
+        }
+      },
+      {
+        "timestamp": "02:01",
+        "period": "Second Half",
+        "moment_type": "penalty_goal",
+        "reason": "David converts penalty to equalize",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 2
+        }
+      },
+      {
+        "timestamp": "02:18",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "reason": "Bamba gives Lille the lead",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 3
+        }
+      },
+      {
+        "timestamp": "02:46",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "reason": "Mbappé equalizes for PSG late in the game",
+        "current_score": {
+          "team_a": 3,
+          "team_b": 3
+        }
+      },
+      {
+        "timestamp": "03:04",
+        "period": "Second Half",
+        "moment_type": "foul",
+        "reason": "Foul on Messi leading to a free-kick in a dangerous area",
+        "current_score": {
+          "team_a": 3,
+          "team_b": 3
+        }
+      },
+      {
+        "timestamp": "03:15",
+        "period": "Second Half",
+        "moment_type": "free_kick_goal",
+        "reason": "Messi scores a dramatic free-kick winner in added time",
+        "current_score": {
+          "team_a": 4,
+          "team_b": 3
+        }
+      },
+      {
+        "timestamp": "02:40-03:15",
+        "period": "Second Half",
+        "moment_type": "high_pressure",
+        "reason": "Tied score, final minutes and added time, leading to a winning goal",
+        "current_score": {
+          "team_a": 3,
+          "team_b": 3
+        }
+      }
+    ]
+  },
+  "players": [
+    {
+      "player_id": "#33",
+      "player_name": "Zaire-Emery",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#33",
+        "player_name": "Zaire-Emery",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 0,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#14",
+      "player_name": "Bernat",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#14",
+        "player_name": "Bernat",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 43,
+        "goals_scored_count": 0,
+        "assists_count": 1
+      },
+      "detailed_analysis": {
+        "player_id": "#14",
+        "player_name": "Bernat",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "role": "Substitute",
+        "analyzed_segments": [
+          {
+            "timeframe": "02:30 to 02:58 (Second Half)",
+            "segment_type": "assist_provider",
+            "minutes_played": 0.47,
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "ball_control": {
+              "total_touches": 3,
+              "touches_in_box": 0,
+              "successful_touches": 3,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 2,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 5,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 2,
+              "passes_attempted": 2,
+              "pass_accuracy_pct": 100.0,
+              "short_passes": {
+                "completed": 2,
+                "attempted": 2
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 1,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 1,
+              "progressive_passes": 1
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 1,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 40,
+              "sprint_distance_meters": 10,
+              "high_intensity_runs": 1,
+              "sprints_count": 0,
+              "top_speed_kmh": 15.0,
+              "average_speed_kmh": 7.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [
+              {
+                "assist_number": 1,
+                "timestamp": "02:40",
+                "game_minute": "87'",
+                "assist_type": "pass",
+                "recipient": "#7 Mbappé",
+                "key_pass_type": "short_pass",
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 3
+                },
+                "score_after": {
+                  "team_a": 3,
+                  "team_b": 3
+                },
+                "is_game_winning_assist": false,
+                "assist_importance": "equalizing_assist"
+              }
+            ],
+            "positioning": {
+              "average_position_x": 70,
+              "average_position_y": 40,
+              "heat_map_zones": [
+                "left_midfield",
+                "attacking_midfield"
+              ],
+              "time_in_opposition_half_pct": 90,
+              "time_in_final_third_pct": 70
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 9,
+              "mental_toughness_rating": 8,
+              "composure_under_pressure": 8,
+              "clutch_factor": "Provided assist for late equalizer",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "excellent"
+            },
+            "match_impact": {
+              "overall_rating": 8.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Assist for equalizer"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 80
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 1,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 2,
+          "pass_accuracy_pct": 100.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 3,
+          "total_distance_meters": 40,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 8.0
+        }
+      }
+    },
+    {
+      "player_id": "#7",
+      "player_name": "Bamba",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#7",
+        "player_name": "Bamba",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#7",
+        "player_name": "Bamba",
+        "team": "LOSC Lille",
+        "position": "Forward",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "02:12 to 02:29 (Second Half)",
+            "segment_type": "goal_scoring_opportunity",
+            "minutes_played": 0.28,
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 3,
+              "touches_in_box": 2,
+              "successful_touches": 3,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 2,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 10,
+              "progressive_carries": 1
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 1,
+              "shots_on_target": 1,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 100.0,
+              "goals_scored": 1,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": [
+                {
+                  "timestamp": "02:18",
+                  "game_minute": "69'",
+                  "shot_number": 1,
+                  "shot_type": "open_play",
+                  "outcome": "goal",
+                  "body_part": "left_foot",
+                  "shot_location": "penalty_area",
+                  "target_location": "top_right",
+                  "distance_from_goal_meters": 10,
+                  "score_before_shot": {
+                    "team_a": 2,
+                    "team_b": 2
+                  },
+                  "score_after_shot": {
+                    "team_a": 2,
+                    "team_b": 3
+                  },
+                  "is_winning_goal": false,
+                  "expected_goals_xG": 0.42,
+                  "match_situation": "Taking the lead after comeback"
+                }
+              ]
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 1,
+              "dribbles_successful": 1,
+              "dribble_success_pct": 100.0,
+              "players_dribbled_past": 1,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 50,
+              "sprint_distance_meters": 20,
+              "high_intensity_runs": 1,
+              "sprints_count": 1,
+              "top_speed_kmh": 28.0,
+              "average_speed_kmh": 15.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [
+              {
+                "goal_number": 1,
+                "timestamp": "02:18",
+                "game_minute": "69'",
+                "goal_type": "open_play",
+                "body_part": "left_foot",
+                "assist_by": "#28 Andre Gomes",
+                "buildup_players": [
+                  "#28 Andre Gomes"
+                ],
+                "buildup_passes": 1,
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 2
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 3
+                },
+                "is_winning_goal": false,
+                "celebration_type": "arms_outstretched",
+                "goal_importance": "go_ahead_goal"
+              }
+            ],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 85,
+              "average_position_y": 55,
+              "heat_map_zones": [
+                "central_attack",
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 90
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 9,
+              "mental_toughness_rating": 9,
+              "composure_under_pressure": 9,
+              "clutch_factor": "Scored go-ahead goal",
+              "critical_plays_count": 1,
+              "decision_making_rating": 9,
+              "performance_in_decisive_moments": "excellent"
+            },
+            "match_impact": {
+              "overall_rating": 9.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Go-ahead goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 90
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 1,
+          "total_assists": 0,
+          "total_shots": 1,
+          "shots_on_target": 1,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 1,
+          "total_tackles_won": 0,
+          "total_touches": 3,
+          "total_distance_meters": 50,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 9.0
+        }
+      }
+    },
+    {
+      "player_id": "#30",
+      "player_name": "Chevalier",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#30",
+        "player_name": "Chevalier",
+        "team": "LOSC LILLE",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#30",
+        "player_name": "Chevalier",
+        "team": "LOSC Lille",
+        "position": "Goalkeeper",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "00:20 to 00:40 (First Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.33,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 6,
+              "clutch_factor": "Conceded goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 6,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 5.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 50
+            }
+          },
+          {
+            "timeframe": "00:50 to 01:05 (First Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.25,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 6,
+              "clutch_factor": "Conceded goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 6,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 5.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 50
+            }
+          },
+          {
+            "timeframe": "02:30 to 02:58 (Second Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.47,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 8,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Conceded equalizer",
+              "critical_plays_count": 0,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 4.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 40
+            }
+          },
+          {
+            "timeframe": "02:59 to 03:35 (Second Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.6,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 10,
+              "mental_toughness_rating": 5,
+              "composure_under_pressure": 4,
+              "clutch_factor": "Conceded match-winning free-kick",
+              "critical_plays_count": 0,
+              "decision_making_rating": 4,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 3.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 30
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 0,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 0,
+          "total_distance_meters": 20,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 4.25
+        }
+      }
+    },
+    {
+      "player_id": "#9",
+      "player_name": "David",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#9",
+        "player_name": "David",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#9",
+        "player_name": "David",
+        "team": "LOSC Lille",
+        "position": "Forward",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "01:45 to 02:10 (Second Half)",
+            "segment_type": "penalty_scorer",
+            "minutes_played": 0.42,
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 1,
+              "touches_in_box": 0,
+              "successful_touches": 1,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 0.5,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 1,
+              "shots_on_target": 1,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 100.0,
+              "goals_scored": 1,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": [
+                {
+                  "timestamp": "02:00",
+                  "game_minute": "58'",
+                  "shot_number": 1,
+                  "shot_type": "penalty",
+                  "outcome": "goal",
+                  "body_part": "right_foot",
+                  "shot_location": "penalty_spot",
+                  "target_location": "bottom_left",
+                  "distance_from_goal_meters": 11,
+                  "score_before_shot": {
+                    "team_a": 2,
+                    "team_b": 1
+                  },
+                  "score_after_shot": {
+                    "team_a": 2,
+                    "team_b": 2
+                  },
+                  "is_winning_goal": false,
+                  "expected_goals_xG": 0.76,
+                  "match_situation": "Equalizing goal from penalty"
+                }
+              ]
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 10,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [
+              {
+                "goal_number": 1,
+                "timestamp": "02:00",
+                "game_minute": "58'",
+                "goal_type": "penalty",
+                "body_part": "right_foot",
+                "assist_by": "Penalty kick",
+                "buildup_players": [],
+                "buildup_passes": 0,
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 1
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 2
+                },
+                "is_winning_goal": false,
+                "celebration_type": "running_to_teammates",
+                "goal_importance": "equalizing_goal"
+              }
+            ],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 50,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 100
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 9,
+              "mental_toughness_rating": 9,
+              "composure_under_pressure": 9,
+              "clutch_factor": "Scored crucial penalty",
+              "critical_plays_count": 1,
+              "decision_making_rating": 9,
+              "performance_in_decisive_moments": "excellent"
+            },
+            "match_impact": {
+              "overall_rating": 8.5,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Equalizing penalty goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 85
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 1,
+          "total_assists": 0,
+          "total_shots": 1,
+          "shots_on_target": 1,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 1,
+          "total_distance_meters": 10,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 8.5
+        }
+      }
+    },
+    {
+      "player_id": "#8",
+      "player_name": "Ruiz",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#8",
+        "player_name": "Ruiz",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#17",
+      "player_name": "Vitinha",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#17",
+        "player_name": "Vitinha",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 1
+      },
+      "detailed_analysis": {
+        "player_id": "#17",
+        "player_name": "Vitinha",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "00:50 to 01:05 (First Half)",
+            "segment_type": "assist_provider",
+            "minutes_played": 0.25,
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "ball_control": {
+              "total_touches": 2,
+              "touches_in_box": 1,
+              "successful_touches": 2,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 1,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 2,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 1,
+              "passes_attempted": 1,
+              "pass_accuracy_pct": 100.0,
+              "short_passes": {
+                "completed": 1,
+                "attempted": 1
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 1,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 1,
+              "progressive_passes": 1
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 1,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 30,
+              "sprint_distance_meters": 5,
+              "high_intensity_runs": 1,
+              "sprints_count": 0,
+              "top_speed_kmh": 10.0,
+              "average_speed_kmh": 5.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [
+              {
+                "assist_number": 1,
+                "timestamp": "00:56",
+                "game_minute": "17'",
+                "assist_type": "pass",
+                "recipient": "#10 Neymar",
+                "key_pass_type": "short_pass",
+                "score_before": {
+                  "team_a": 1,
+                  "team_b": 0
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 0
+                },
+                "is_game_winning_assist": false,
+                "assist_importance": "contributed_to_second_goal"
+              }
+            ],
+            "positioning": {
+              "average_position_x": 75,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "central_midfield",
+                "final_third"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 80
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 7,
+              "composure_under_pressure": 8,
+              "clutch_factor": "Provided key assist",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "good"
+            },
+            "match_impact": {
+              "overall_rating": 7.5,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Assist for Neymar's goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 75
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 1,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 1,
+          "pass_accuracy_pct": 100.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 2,
+          "total_distance_meters": 30,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 7.5
+        }
+      }
+    },
+    {
+      "player_id": "#3",
+      "player_name": "Djalo",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#3",
+        "player_name": "Djalo",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#3",
+        "player_name": "Djalo",
+        "team": "LOSC Lille",
+        "position": "Defender",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "00:20 to 00:40 (First Half)",
+            "segment_type": "defensive_action",
+            "minutes_played": 0.33,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 1,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 1,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 5,
+              "high_intensity_runs": 1,
+              "sprints_count": 0,
+              "top_speed_kmh": 10.0,
+              "average_speed_kmh": 5.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 20,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "defensive_third",
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Failed to stop goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 4.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 1,
+              "positive_impact_score": 40
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 0,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 0,
+          "total_distance_meters": 20,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 4.0
+        }
+      }
+    },
+    {
+      "player_id": "#20",
+      "player_name": "Angel Gomes",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#20",
+        "player_name": "Angel Gomes",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#29",
+      "player_name": "Pembele",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#29",
+        "player_name": "Pembele",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#28",
+      "player_name": "Andre Gomes",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#28",
+        "player_name": "Andre Gomes",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 2
+      },
+      "detailed_analysis": {
+        "player_id": "#28",
+        "player_name": "Andre Gomes",
+        "team": "LOSC Lille",
+        "position": "Midfielder",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "01:17 to 01:39 (First Half)",
+            "segment_type": "assist_provider",
+            "minutes_played": 0.37,
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "ball_control": {
+              "total_touches": 1,
+              "touches_in_box": 0,
+              "successful_touches": 1,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 1,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 1,
+              "passes_attempted": 1,
+              "pass_accuracy_pct": 100.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 1,
+                "attempted": 1
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 1,
+              "through_balls": 0,
+              "crosses_attempted": 1,
+              "crosses_completed": 1,
+              "passes_into_final_third": 1,
+              "progressive_passes": 1
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 1,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 5,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 8.0,
+              "average_speed_kmh": 4.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [
+              {
+                "assist_number": 1,
+                "timestamp": "01:23",
+                "game_minute": "24'",
+                "assist_type": "cross",
+                "recipient": "#18 Diakité",
+                "key_pass_type": "cross",
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 0
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 1
+                },
+                "is_game_winning_assist": false,
+                "assist_importance": "first_assist_for_team"
+              }
+            ],
+            "positioning": {
+              "average_position_x": 70,
+              "average_position_y": 90,
+              "heat_map_zones": [
+                "right_wing",
+                "final_third"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 100
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 7,
+              "composure_under_pressure": 8,
+              "clutch_factor": "Provided assist to reduce deficit",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "good"
+            },
+            "match_impact": {
+              "overall_rating": 7.5,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Assist for Diakité's goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 75
+            }
+          },
+          {
+            "timeframe": "01:45 to 02:10 (Second Half)",
+            "segment_type": "penalty_won",
+            "minutes_played": 0.42,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 1,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 10,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 1,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 20,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 100
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 8,
+              "mental_toughness_rating": 7,
+              "composure_under_pressure": 8,
+              "clutch_factor": "Won penalty to equalize",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "good"
+            },
+            "match_impact": {
+              "overall_rating": 7.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Won penalty"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 70
+            }
+          },
+          {
+            "timeframe": "02:12 to 02:29 (Second Half)",
+            "segment_type": "assist_provider",
+            "minutes_played": 0.28,
+            "goals_scored": 0,
+            "assists_provided": 1,
+            "ball_control": {
+              "total_touches": 1,
+              "touches_in_box": 0,
+              "successful_touches": 1,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 1,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 1,
+              "passes_attempted": 1,
+              "pass_accuracy_pct": 100.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 1,
+                "attempted": 1
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 1,
+              "through_balls": 1,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 1,
+              "progressive_passes": 1
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 1,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 5,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 8.0,
+              "average_speed_kmh": 4.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [
+              {
+                "assist_number": 2,
+                "timestamp": "02:14",
+                "game_minute": "69'",
+                "assist_type": "through_ball",
+                "recipient": "#7 Bamba",
+                "key_pass_type": "through_ball",
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 2
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 3
+                },
+                "is_game_winning_assist": false,
+                "assist_importance": "assist_for_go_ahead_goal"
+              }
+            ],
+            "positioning": {
+              "average_position_x": 60,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "central_midfield",
+                "attacking_midfield"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 80
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 8,
+              "mental_toughness_rating": 8,
+              "composure_under_pressure": 9,
+              "clutch_factor": "Provided assist for go-ahead goal",
+              "critical_plays_count": 1,
+              "decision_making_rating": 9,
+              "performance_in_decisive_moments": "excellent"
+            },
+            "match_impact": {
+              "overall_rating": 8.5,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Assist for Bamba's goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 85
+            }
+          },
+          {
+            "timeframe": "02:59 to 03:35 (Second Half)",
+            "segment_type": "foul_committed",
+            "minutes_played": 0.6,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 10,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 1,
+              "fouls_won": 0,
+              "yellow_cards": 1,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 60,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "defensive_midfield"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 9,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Conceded match-winning free-kick",
+              "critical_plays_count": 1,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 4.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Conceded match-winning free-kick"
+              ],
+              "mistakes_leading_to_chances": 1,
+              "positive_impact_score": 40
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 2,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 3,
+          "pass_accuracy_pct": 100.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 2,
+          "total_distance_meters": 60,
+          "fouls_committed": 1,
+          "fouls_won": 1,
+          "yellow_cards": 1,
+          "overall_performance_rating": 7.0
+        }
+      }
+    },
+    {
+      "player_id": "#10",
+      "player_name": "Cabella",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#10",
+        "player_name": "Cabella",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#10",
+        "player_name": "Neymar",
+        "team": "Paris Saint-Germain",
+        "position": "Forward",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "00:50 to 01:05 (First Half)",
+            "segment_type": "goal_scoring_opportunity",
+            "minutes_played": 0.25,
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 6,
+              "touches_in_box": 2,
+              "successful_touches": 6,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 4,
+              "first_touch_quality": "excellent",
+              "ball_carrying_distance_meters": 15,
+              "progressive_carries": 1
+            },
+            "passing_stats": {
+              "passes_completed": 1,
+              "passes_attempted": 1,
+              "pass_accuracy_pct": 100.0,
+              "short_passes": {
+                "completed": 1,
+                "attempted": 1
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 1,
+              "progressive_passes": 1
+            },
+            "shooting_stats": {
+              "total_shots": 1,
+              "shots_on_target": 1,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 100.0,
+              "goals_scored": 1,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": [
+                {
+                  "timestamp": "00:57",
+                  "game_minute": "17'",
+                  "shot_number": 1,
+                  "shot_type": "open_play",
+                  "outcome": "goal",
+                  "body_part": "right_foot",
+                  "shot_location": "penalty_area",
+                  "target_location": "bottom_right",
+                  "distance_from_goal_meters": 10,
+                  "score_before_shot": {
+                    "team_a": 1,
+                    "team_b": 0
+                  },
+                  "score_after_shot": {
+                    "team_a": 2,
+                    "team_b": 0
+                  },
+                  "is_winning_goal": false,
+                  "expected_goals_xG": 0.38,
+                  "match_situation": "Extending the lead"
+                }
+              ]
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 1,
+              "dribbles_successful": 1,
+              "dribble_success_pct": 100.0,
+              "players_dribbled_past": 1,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 80,
+              "sprint_distance_meters": 20,
+              "high_intensity_runs": 1,
+              "sprints_count": 1,
+              "top_speed_kmh": 25.0,
+              "average_speed_kmh": 12.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [
+              {
+                "goal_number": 1,
+                "timestamp": "00:57",
+                "game_minute": "17'",
+                "goal_type": "open_play",
+                "body_part": "right_foot",
+                "assist_by": "#17 Vitinha",
+                "buildup_players": [
+                  "#17 Vitinha"
+                ],
+                "buildup_passes": 1,
+                "score_before": {
+                  "team_a": 1,
+                  "team_b": 0
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 0
+                },
+                "is_winning_goal": false,
+                "celebration_type": "hug_teammate",
+                "goal_importance": "second_goal"
+              }
+            ],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 80,
+              "average_position_y": 45,
+              "heat_map_zones": [
+                "left_wing",
+                "central_attack",
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 80
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 8,
+              "composure_under_pressure": 9,
+              "clutch_factor": "Scored to extend lead",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "excellent"
+            },
+            "match_impact": {
+              "overall_rating": 8.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Second goal"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 80
+            }
+          },
+          {
+            "timeframe": "01:45 to 02:10 (Second Half)",
+            "segment_type": "injury_exit",
+            "minutes_played": 0.42,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 10,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 50,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "midfield"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 0,
+              "mental_toughness_rating": 0,
+              "composure_under_pressure": 0,
+              "clutch_factor": "Not applicable",
+              "critical_plays_count": 0,
+              "decision_making_rating": 0,
+              "performance_in_decisive_moments": "not_applicable"
+            },
+            "match_impact": {
+              "overall_rating": 5.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Injury"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 50
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 1,
+          "total_assists": 0,
+          "total_shots": 1,
+          "shots_on_target": 1,
+          "total_passes_completed": 1,
+          "pass_accuracy_pct": 100.0,
+          "total_dribbles_successful": 1,
+          "total_tackles_won": 0,
+          "total_touches": 6,
+          "total_distance_meters": 90,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 7.5
+        }
+      }
+    },
+    {
+      "player_id": "#18",
+      "player_name": "Diakité",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#18",
+        "player_name": "Diakité",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#18",
+        "player_name": "Diakité",
+        "team": "LOSC Lille",
+        "position": "Defender",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "00:20 to 00:40 (First Half)",
+            "segment_type": "defensive_action",
+            "minutes_played": 0.33,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 1,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 1,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 5,
+              "high_intensity_runs": 1,
+              "sprints_count": 0,
+              "top_speed_kmh": 10.0,
+              "average_speed_kmh": 5.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 20,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "defensive_third",
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Failed to stop goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 4.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 1,
+              "positive_impact_score": 40
+            }
+          },
+          {
+            "timeframe": "01:17 to 01:39 (First Half)",
+            "segment_type": "goal_scoring_opportunity",
+            "minutes_played": 0.37,
+            "goals_scored": 1,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 1,
+              "touches_in_box": 1,
+              "successful_touches": 1,
+              "touch_success_rate": 100.0,
+              "ball_control_time_seconds": 0.5,
+              "first_touch_quality": "good",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 1,
+              "shots_on_target": 1,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 100.0,
+              "goals_scored": 1,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": [
+                {
+                  "timestamp": "01:24",
+                  "game_minute": "24'",
+                  "shot_number": 1,
+                  "shot_type": "header",
+                  "outcome": "goal",
+                  "body_part": "head",
+                  "shot_location": "penalty_area_central",
+                  "target_location": "top_left",
+                  "distance_from_goal_meters": 6,
+                  "score_before_shot": {
+                    "team_a": 2,
+                    "team_b": 0
+                  },
+                  "score_after_shot": {
+                    "team_a": 2,
+                    "team_b": 1
+                  },
+                  "is_winning_goal": false,
+                  "expected_goals_xG": 0.25,
+                  "match_situation": "Reducing the deficit"
+                }
+              ]
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 1,
+              "duels_lost": 0,
+              "aerial_duels_won": 1,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 15,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [
+              {
+                "goal_number": 1,
+                "timestamp": "01:24",
+                "game_minute": "24'",
+                "goal_type": "header",
+                "body_part": "head",
+                "assist_by": "#28 Andre Gomes",
+                "buildup_players": [
+                  "#28 Andre Gomes"
+                ],
+                "buildup_passes": 1,
+                "score_before": {
+                  "team_a": 2,
+                  "team_b": 0
+                },
+                "score_after": {
+                  "team_a": 2,
+                  "team_b": 1
+                },
+                "is_winning_goal": false,
+                "celebration_type": "running_to_teammates",
+                "goal_importance": "first_goal_for_team"
+              }
+            ],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 80,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 100,
+              "time_in_final_third_pct": 100
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 7,
+              "composure_under_pressure": 8,
+              "clutch_factor": "Scored to bring team back into game",
+              "critical_plays_count": 1,
+              "decision_making_rating": 8,
+              "performance_in_decisive_moments": "good"
+            },
+            "match_impact": {
+              "overall_rating": 7.5,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Goal scored"
+              ],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 75
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 1,
+          "total_assists": 0,
+          "total_shots": 1,
+          "shots_on_target": 1,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 1,
+          "total_distance_meters": 35,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 5.75
+        }
+      }
+    },
+    {
+      "player_id": "#4",
+      "player_name": "Ramos",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#4",
+        "player_name": "Ramos",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#4",
+        "player_name": "Ramos",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "02:59 to 03:35 (Second Half)",
+            "segment_type": "match_end_celebration",
+            "minutes_played": 0.6,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 50,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "midfield"
+              ],
+              "time_in_opposition_half_pct": 50,
+              "time_in_final_third_pct": 20
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 0,
+              "mental_toughness_rating": 0,
+              "composure_under_pressure": 0,
+              "clutch_factor": "Not applicable",
+              "critical_plays_count": 0,
+              "decision_making_rating": 0,
+              "performance_in_decisive_moments": "not_applicable"
+            },
+            "match_impact": {
+              "overall_rating": 6.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 60
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 0,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 0,
+          "total_distance_meters": 20,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 6.0
+        }
+      }
+    },
+    {
+      "player_id": "#21",
+      "player_name": "Andre",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#21",
+        "player_name": "Andre",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#6",
+      "player_name": "Fonte",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#6",
+        "player_name": "Fonte",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#6",
+        "player_name": "Verratti",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "01:45 to 02:10 (Second Half)",
+            "segment_type": "penalty_conceded",
+            "minutes_played": 0.42,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 1,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 10,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 1,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 20,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "defensive_midfield",
+                "penalty_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 8,
+              "mental_toughness_rating": 5,
+              "composure_under_pressure": 4,
+              "clutch_factor": "Conceded penalty",
+              "critical_plays_count": 1,
+              "decision_making_rating": 4,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 3.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [
+                "Conceded penalty"
+              ],
+              "mistakes_leading_to_chances": 1,
+              "positive_impact_score": 30
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 0,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 0,
+          "total_distance_meters": 10,
+          "fouls_committed": 1,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 3.0
+        }
+      }
+    },
+    {
+      "player_id": "#25",
+      "player_name": "Nuno Mendes",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#25",
+        "player_name": "Nuno Mendes",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#22",
+      "player_name": "Weah",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#22",
+        "player_name": "Weah",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#99",
+      "player_name": "Donnarumma",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#99",
+        "player_name": "Donnarumma",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0
+      },
+      "detailed_analysis": {
+        "player_id": "#99",
+        "player_name": "Donnarumma",
+        "team": "Paris Saint-Germain",
+        "position": "Goalkeeper",
+        "role": "Starter",
+        "analyzed_segments": [
+          {
+            "timeframe": "01:17 to 01:39 (First Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.37,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 6,
+              "clutch_factor": "Conceded goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 6,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 5.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 50
+            }
+          },
+          {
+            "timeframe": "01:45 to 02:10 (Second Half)",
+            "segment_type": "penalty_conceded",
+            "minutes_played": 0.42,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 8,
+              "mental_toughness_rating": 6,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Conceded penalty",
+              "critical_plays_count": 0,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 4.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 40
+            }
+          },
+          {
+            "timeframe": "02:12 to 02:29 (Second Half)",
+            "segment_type": "goal_conceded",
+            "minutes_played": 0.28,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 5,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 2.0,
+              "average_speed_kmh": 1.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 7,
+              "mental_toughness_rating": 5,
+              "composure_under_pressure": 5,
+              "clutch_factor": "Conceded goal",
+              "critical_plays_count": 0,
+              "decision_making_rating": 5,
+              "performance_in_decisive_moments": "poor"
+            },
+            "match_impact": {
+              "overall_rating": 3.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 30
+            }
+          },
+          {
+            "timeframe": "02:59 to 03:35 (Second Half)",
+            "segment_type": "match_end_celebration",
+            "minutes_played": 0.6,
+            "goals_scored": 0,
+            "assists_provided": 0,
+            "ball_control": {
+              "total_touches": 0,
+              "touches_in_box": 0,
+              "successful_touches": 0,
+              "touch_success_rate": 0.0,
+              "ball_control_time_seconds": 0,
+              "first_touch_quality": "not_applicable",
+              "ball_carrying_distance_meters": 0,
+              "progressive_carries": 0
+            },
+            "passing_stats": {
+              "passes_completed": 0,
+              "passes_attempted": 0,
+              "pass_accuracy_pct": 0.0,
+              "short_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "medium_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "long_passes": {
+                "completed": 0,
+                "attempted": 0
+              },
+              "key_passes": 0,
+              "through_balls": 0,
+              "crosses_attempted": 0,
+              "crosses_completed": 0,
+              "passes_into_final_third": 0,
+              "progressive_passes": 0
+            },
+            "shooting_stats": {
+              "total_shots": 0,
+              "shots_on_target": 0,
+              "shots_off_target": 0,
+              "shots_blocked": 0,
+              "shot_accuracy_pct": 0.0,
+              "goals_scored": 0,
+              "big_chances_created": 0,
+              "big_chances_missed": 0,
+              "shot_attempts": []
+            },
+            "dribbling_stats": {
+              "dribbles_attempted": 0,
+              "dribbles_successful": 0,
+              "dribble_success_pct": 0.0,
+              "players_dribbled_past": 0,
+              "times_dispossessed": 0,
+              "times_tackled": 0,
+              "nutmegs": 0,
+              "skill_moves_successful": 0
+            },
+            "defensive_stats": {
+              "tackles_attempted": 0,
+              "tackles_won": 0,
+              "tackle_success_pct": 0.0,
+              "interceptions": 0,
+              "clearances": 0,
+              "blocks": 0,
+              "recoveries": 0,
+              "duels_won": 0,
+              "duels_lost": 0,
+              "aerial_duels_won": 0,
+              "aerial_duels_lost": 0
+            },
+            "physical_metrics": {
+              "distance_covered_meters": 20,
+              "sprint_distance_meters": 0,
+              "high_intensity_runs": 0,
+              "sprints_count": 0,
+              "top_speed_kmh": 5.0,
+              "average_speed_kmh": 3.0
+            },
+            "discipline": {
+              "fouls_committed": 0,
+              "fouls_won": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "offsides": 0
+            },
+            "goals_detail": [],
+            "assists_detail": [],
+            "positioning": {
+              "average_position_x": 5,
+              "average_position_y": 50,
+              "heat_map_zones": [
+                "goalkeeper_area"
+              ],
+              "time_in_opposition_half_pct": 0,
+              "time_in_final_third_pct": 0
+            },
+            "pressure_metrics": {
+              "pressure_intensity_rating": 0,
+              "mental_toughness_rating": 0,
+              "composure_under_pressure": 0,
+              "clutch_factor": "Not applicable",
+              "critical_plays_count": 0,
+              "decision_making_rating": 0,
+              "performance_in_decisive_moments": "not_applicable"
+            },
+            "match_impact": {
+              "overall_rating": 6.0,
+              "man_of_the_match_worthy": false,
+              "game_changing_actions": [],
+              "mistakes_leading_to_chances": 0,
+              "positive_impact_score": 60
+            }
+          }
+        ],
+        "segment_totals": {
+          "total_goals": 0,
+          "total_assists": 0,
+          "total_shots": 0,
+          "shots_on_target": 0,
+          "total_passes_completed": 0,
+          "pass_accuracy_pct": 0.0,
+          "total_dribbles_successful": 0,
+          "total_tackles_won": 0,
+          "total_touches": 0,
+          "total_distance_meters": 30,
+          "fouls_committed": 0,
+          "fouls_won": 0,
+          "yellow_cards": 0,
+          "overall_performance_rating": 4.5
+        }
+      }
+    }
+  ]
+}

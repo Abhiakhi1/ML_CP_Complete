@@ -1,0 +1,12 @@
+timestamp,quarters_present,total_duration_seconds,segments_analyzed,analysis_method,player_id,team,visible_quarters,is_starter,estimated_minutes,total_fgm,total_fga,total_pts,total_ast,total_reb,total_tov
+2025-10-22T11:27:56.733582,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #30 Curry,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733621,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #11 Thompson,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733637,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #23 Green,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733648,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #34 Livingston,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733655,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #9 Iguodala,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733664,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,GSW #40 Barnes,Golden State Warriors,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733672,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,CLE #23 James,Cleveland Cavaliers,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733679,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,CLE #2 Irving,Cleveland Cavaliers,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733687,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,CLE #0 Love,Cleveland Cavaliers,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733694,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,CLE #4 Shumpert,Cleveland Cavaliers,Q4,True,2,0,0,0,0,0,0
+2025-10-22T11:27:56.733700,Q4,182,0:00-3:02 (Compilation of Q4 final minutes),two_pass_skim_focus,CLE #24 Jefferson,Cleveland Cavaliers,Q4,True,2,0,0,0,0,0,0

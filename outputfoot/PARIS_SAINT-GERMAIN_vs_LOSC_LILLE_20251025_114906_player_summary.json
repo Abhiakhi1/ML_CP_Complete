@@ -1,0 +1,367 @@
+{
+  "match_info": {
+    "team_a": "PARIS SAINT-GERMAIN",
+    "team_b": "LOSC LILLE",
+    "team_a_color": "Navy Blue",
+    "team_b_color": "White",
+    "match_type": "Ligue 1",
+    "total_duration_seconds": 231,
+    "periods_present": [
+      "First Half",
+      "Second Half"
+    ],
+    "game_time_range": "0:00-90:00+",
+    "initial_score": {
+      "team_a": 0,
+      "team_b": 0
+    },
+    "final_score": {
+      "team_a": 4,
+      "team_b": 3
+    }
+  },
+  "players": [
+    {
+      "player_id": "#3",
+      "player_name": "Djalo",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#18",
+      "player_name": "Diakité",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#17",
+      "player_name": "Vitinha",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#99",
+      "player_name": "Donnarumma",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Goalkeeper",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#4",
+      "player_name": "Ramos",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#29",
+      "player_name": "Pembele",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#10",
+      "player_name": "Cabella",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#21",
+      "player_name": "Andre",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#22",
+      "player_name": "Weah",
+      "team": "LOSC LILLE",
+      "position": "Forward",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#30",
+      "player_name": "Chevalier",
+      "team": "LOSC LILLE",
+      "position": "Goalkeeper",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#7",
+      "player_name": "Bamba",
+      "team": "LOSC LILLE",
+      "position": "Forward",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#9",
+      "player_name": "David",
+      "team": "LOSC LILLE",
+      "position": "Forward",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#6",
+      "player_name": "Fonte",
+      "team": "LOSC LILLE",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#25",
+      "player_name": "Nuno Mendes",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#28",
+      "player_name": "Andre Gomes",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#33",
+      "player_name": "Zaire-Emery",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#8",
+      "player_name": "Ruiz",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#14",
+      "player_name": "Bernat",
+      "team": "PARIS SAINT-GERMAIN",
+      "position": "Defender",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    },
+    {
+      "player_id": "#20",
+      "player_name": "Angel Gomes",
+      "team": "LOSC LILLE",
+      "position": "Midfielder",
+      "performance": {
+        "goals": 0,
+        "assists": 0,
+        "shots": 0,
+        "shots_on_target": 0,
+        "passes_completed": 0,
+        "pass_accuracy": 0,
+        "dribbles_successful": 0,
+        "tackles_won": 0,
+        "distance_covered": 0,
+        "rating": 0
+      }
+    }
+  ]
+}

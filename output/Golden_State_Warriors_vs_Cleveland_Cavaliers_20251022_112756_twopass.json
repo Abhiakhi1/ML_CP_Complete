@@ -1,0 +1,394 @@
+{
+  "game_info": {
+    "video_structure": {
+      "team_a": "Golden State Warriors",
+      "team_b": "Cleveland Cavaliers",
+      "match_type": "NBA Finals",
+      "total_duration_seconds": 182,
+      "quarters_present": [
+        "Q4"
+      ],
+      "game_time_range": "Q4 1:59-0:00"
+    },
+    "analysis_metadata": {
+      "segments_analyzed": [
+        "0:00-3:02 (Compilation of Q4 final minutes)"
+      ],
+      "total_analysis_duration": "3.03 minutes",
+      "pressure_segments": [
+        "0:00-3:02"
+      ]
+    },
+    "key_moments": [
+      {
+        "timestamp": "0:08",
+        "quarter": "Q4",
+        "game_time": "1:52",
+        "moment_type": "block",
+        "players_involved": [
+          "GSW #34 Livingston",
+          "CLE #0 Love"
+        ],
+        "event_details": "Block by GSW #34 Livingston on CLE #0 Love's layup attempt."
+      },
+      {
+        "timestamp": "0:09",
+        "quarter": "Q4",
+        "game_time": "1:50",
+        "moment_type": "rebound",
+        "players_involved": [
+          "GSW #23 Green"
+        ],
+        "event_details": "Defensive rebound by GSW #23 Green."
+      },
+      {
+        "timestamp": "0:15",
+        "quarter": "Q4",
+        "game_time": "1:37",
+        "moment_type": "foul_and_block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #11 Thompson"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #11 Thompson's layup attempt, followed by a foul call on James."
+      },
+      {
+        "timestamp": "0:32",
+        "quarter": "Q4",
+        "game_time": "1:25",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #0 Love",
+          "GSW #9 Iguodala"
+        ],
+        "event_details": "Block by CLE #0 Love on GSW #9 Iguodala's layup attempt."
+      },
+      {
+        "timestamp": "0:33",
+        "quarter": "Q4",
+        "game_time": "1:23",
+        "moment_type": "rebound",
+        "players_involved": [
+          "CLE #23 James"
+        ],
+        "event_details": "Defensive rebound by CLE #23 James."
+      },
+      {
+        "timestamp": "0:38",
+        "quarter": "Q4",
+        "game_time": "1:16",
+        "moment_type": "block",
+        "players_involved": [
+          "GSW #23 Green",
+          "CLE #2 Irving"
+        ],
+        "event_details": "Block by GSW #23 Green on CLE #2 Irving's layup attempt. Ball out of bounds, CLE possession."
+      },
+      {
+        "timestamp": "0:56",
+        "quarter": "Q4",
+        "game_time": "1:05",
+        "moment_type": "block",
+        "players_involved": [
+          "GSW #34 Livingston",
+          "CLE #2 Irving"
+        ],
+        "event_details": "Block by GSW #34 Livingston on CLE #2 Irving's jump shot attempt."
+      },
+      {
+        "timestamp": "1:06",
+        "quarter": "Q4",
+        "game_time": "0:50",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #11 Thompson"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #11 Thompson's jump shot attempt."
+      },
+      {
+        "timestamp": "1:10",
+        "quarter": "Q4",
+        "game_time": "0:49",
+        "moment_type": "coach_reaction",
+        "players_involved": [
+          "GSW Coach Steve Kerr"
+        ],
+        "event_details": "GSW Coach Steve Kerr reacts intensely to the play."
+      },
+      {
+        "timestamp": "1:12",
+        "quarter": "Q4",
+        "game_time": "0:47",
+        "moment_type": "player_reaction",
+        "players_involved": [
+          "GSW #9 Iguodala"
+        ],
+        "event_details": "GSW #9 Iguodala reacts in disbelief, likely to a call or missed call."
+      },
+      {
+        "timestamp": "1:36",
+        "quarter": "Q4",
+        "game_time": "0:41",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #9 Iguodala"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #9 Iguodala's layup attempt."
+      },
+      {
+        "timestamp": "1:52",
+        "quarter": "Q4",
+        "game_time": "0:31",
+        "moment_type": "block",
+        "players_involved": [
+          "GSW #23 Green",
+          "CLE #24 Jefferson"
+        ],
+        "event_details": "Block by GSW #23 Green on CLE #24 Jefferson's jump shot attempt."
+      },
+      {
+        "timestamp": "2:03",
+        "quarter": "Q4",
+        "game_time": "0:19",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #11 Thompson"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #11 Thompson's layup attempt."
+      },
+      {
+        "timestamp": "2:14",
+        "quarter": "Q4",
+        "game_time": "0:08",
+        "moment_type": "block",
+        "players_involved": [
+          "GSW #34 Livingston",
+          "CLE #2 Irving"
+        ],
+        "event_details": "Block by GSW #34 Livingston on CLE #2 Irving's layup attempt."
+      },
+      {
+        "timestamp": "2:22",
+        "quarter": "Q4",
+        "game_time": "0:04",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #11 Thompson"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #11 Thompson's jump shot attempt."
+      },
+      {
+        "timestamp": "2:26",
+        "quarter": "Q4",
+        "game_time": "0:03",
+        "moment_type": "player_reaction",
+        "players_involved": [
+          "GSW #34 Livingston"
+        ],
+        "event_details": "GSW #34 Livingston reacts to the intensity of the game."
+      },
+      {
+        "timestamp": "2:31",
+        "quarter": "Q4",
+        "game_time": "0:02",
+        "moment_type": "player_ref_interaction",
+        "players_involved": [
+          "CLE #23 James",
+          "Referee"
+        ],
+        "event_details": "CLE #23 James argues with a referee, gesturing intensely."
+      },
+      {
+        "timestamp": "2:46",
+        "quarter": "Q4",
+        "game_time": "0:00",
+        "moment_type": "block",
+        "players_involved": [
+          "CLE #23 James",
+          "GSW #30 Curry"
+        ],
+        "event_details": "Block by CLE #23 James on GSW #30 Curry's layup attempt in the final seconds."
+      },
+      {
+        "timestamp": "2:54",
+        "quarter": "Q4",
+        "game_time": "0:00",
+        "moment_type": "free_throw_attempt",
+        "players_involved": [
+          "GSW #34 Livingston"
+        ],
+        "event_details": "GSW #34 Livingston attempts a free throw."
+      },
+      {
+        "timestamp": "2:57",
+        "quarter": "Q4",
+        "game_time": "0:00",
+        "moment_type": "free_throw_miss",
+        "players_involved": [
+          "GSW #34 Livingston"
+        ],
+        "event_details": "GSW #34 Livingston misses a free throw."
+      }
+    ]
+  },
+  "players": [
+    {
+      "player_id": "GSW #30 Curry",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #30 Curry",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "GSW #11 Thompson",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #11 Thompson",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "GSW #23 Green",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #23 Green",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "GSW #34 Livingston",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #34 Livingston",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "GSW #9 Iguodala",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #9 Iguodala",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "GSW #40 Barnes",
+      "team": "Golden State Warriors",
+      "detection_info": {
+        "player_id": "GSW #40 Barnes",
+        "team": "Golden State Warriors",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "CLE #23 James",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "CLE #23 James",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "CLE #2 Irving",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "CLE #2 Irving",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "CLE #0 Love",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "CLE #0 Love",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "CLE #4 Shumpert",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "CLE #4 Shumpert",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "CLE #24 Jefferson",
+      "team": "Cleveland Cavaliers",
+      "detection_info": {
+        "player_id": "CLE #24 Jefferson",
+        "team": "Cleveland Cavaliers",
+        "visible_quarters": [
+          "Q4"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 2
+      },
+      "detailed_analysis": {}
+    }
+  ]
+}

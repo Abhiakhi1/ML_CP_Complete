@@ -1,0 +1,103 @@
+================================================================================
+FOOTBALL MATCH ANALYSIS REPORT
+================================================================================
+
+Match: PARIS SAINT-GERMAIN vs LOSC LILLE
+Competition: Ligue 1 Uber Eats
+Final Score: 4 - 3
+
+MATCH STATISTICS
+--------------------------------------------------------------------------------
+Total Goals: 7
+Total Fouls: 2
+Yellow Cards: 2
+Red Cards: 0
+Pressure Moments: 2
+Set Pieces: 3
+Substitutions: 1
+
+TOP PERFORMERS
+--------------------------------------------------------------------------------
+1. Chevalier (LOSC LILLE) - Rating: 9.5/10
+   Position: Goalkeeper | Goals: 1 | Assists: 0
+
+2. Cabella (LOSC LILLE) - Rating: 8.0/10
+   Position: Midfielder | Goals: 1 | Assists: 0
+
+3. Bamba (LOSC LILLE) - Rating: 8.0/10
+   Position: Forward | Goals: 1 | Assists: 0
+
+4. David (LOSC LILLE) - Rating: 8.0/10
+   Position: Forward | Goals: 1 | Assists: 0
+
+5. Andre Gomes (LOSC LILLE) - Rating: 7.8/10
+   Position: Midfielder | Goals: 0 | Assists: 2
+
+GOALS CHRONOLOGY
+--------------------------------------------------------------------------------
+12': Mbappé (PARIS SAINT-GERMAIN)
+   Type: open_play | Body part: right_foot
+   Score: 1-0
+
+17': Neymar (PARIS SAINT-GERMAIN)
+   Type: open_play | Body part: right_foot
+   Assist: Vitinha
+   Score: 2-0
+
+24': Diakité (LOSC LILLE)
+   Type: header | Body part: header
+   Assist: Andre Gomes
+   Score: 2-1
+
+58': David (LOSC LILLE)
+   Type: penalty | Body part: right_foot
+   Score: 2-2
+
+69': Bamba (LOSC LILLE)
+   Type: open_play | Body part: right_foot
+   Assist: Andre Gomes
+   Score: 2-3
+
+87': Mbappé (PARIS SAINT-GERMAIN)
+   Type: open_play | Body part: left_foot
+   Assist: Bernat
+   Score: 3-3
+
+90'+5: Messi (PARIS SAINT-GERMAIN)
+   Type: free_kick | Body part: left_foot
+   Score: 4-3
+
+PRESSURE MOMENTS
+--------------------------------------------------------------------------------
+55'-60': penalty_situation
+   Team under pressure: PARIS SAINT-GERMAIN
+   Intensity: 8/10
+   Outcome: goal_scored
+
+85'-90'+5: late_game_drama
+   Team under pressure: PARIS SAINT-GERMAIN
+   Intensity: 10/10
+   Outcome: goal_scored
+
+TEAM TACTICAL ANALYSIS
+--------------------------------------------------------------------------------
+Team: PARIS SAINT-GERMAIN
+   Formation: 4-3-3
+   Playing Style: possession_based_attacking
+   Pressing Intensity: Unknown
+   Possession: ~58%
+   Passing Accuracy: ~0%
+
+Team: LOSC LILLE
+   Formation: 4-2-3-1
+   Playing Style: counter_attacking_set_pieces
+   Pressing Intensity: Unknown
+   Possession: ~42%
+   Passing Accuracy: ~0%
+
+MATCH NARRATIVE
+--------------------------------------------------------------------------------
+Match Quality: excellent
+Entertainment Value: 9/10
+Tactical Battle: 0/10
+

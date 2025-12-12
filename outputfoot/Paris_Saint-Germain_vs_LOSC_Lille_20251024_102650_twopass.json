@@ -1,0 +1,551 @@
+{
+  "game_info": {
+    "video_structure": {
+      "team_a": "Paris Saint-Germain",
+      "team_b": "LOSC Lille",
+      "match_type": "Ligue 1",
+      "total_duration_seconds": 230,
+      "periods_present": [
+        "First Half",
+        "Second Half"
+      ],
+      "game_time_range": "12'-90'+5"
+    },
+    "analysis_metadata": {
+      "segments_analyzed": [
+        "Game time 24' to 90'+5"
+      ],
+      "total_analysis_duration": "71 minutes",
+      "pressure_segments": [
+        "Game time 90'+2 to 90'+5 (Messi's winning free-kick)"
+      ]
+    },
+    "key_moments": [
+      {
+        "timestamp": "0:31",
+        "game_minute": "12'",
+        "period": "First Half",
+        "moment_type": "goal",
+        "players_involved": [
+          "7 Mbappé"
+        ],
+        "event_details": "Mbappé scores, PSG 1-0 Lille",
+        "score_change": "1-0"
+      },
+      {
+        "timestamp": "0:57",
+        "game_minute": "17'",
+        "period": "First Half",
+        "moment_type": "goal",
+        "players_involved": [
+          "10 Neymar",
+          "17 Vitinha"
+        ],
+        "event_details": "Neymar scores with assist from Vitinha, PSG 2-0 Lille",
+        "score_change": "2-0"
+      },
+      {
+        "timestamp": "1:24",
+        "game_minute": "24'",
+        "period": "First Half",
+        "moment_type": "goal",
+        "players_involved": [
+          "18 Diakité",
+          "28 Andre Gomes"
+        ],
+        "event_details": "Diakité scores with a header from Andre Gomes' cross, PSG 2-1 Lille",
+        "score_change": "2-1"
+      },
+      {
+        "timestamp": "1:50",
+        "game_minute": "50'",
+        "period": "Second Half",
+        "moment_type": "injury",
+        "players_involved": [
+          "10 Neymar"
+        ],
+        "event_details": "Neymar leaves the field due to injury"
+      },
+      {
+        "timestamp": "1:55",
+        "game_minute": "57'",
+        "period": "Second Half",
+        "moment_type": "foul",
+        "players_involved": [
+          "6 Verratti"
+        ],
+        "event_details": "Verratti commits a foul in the box, leading to a penalty"
+      },
+      {
+        "timestamp": "1:59",
+        "game_minute": "58'",
+        "period": "Second Half",
+        "moment_type": "penalty_goal",
+        "players_involved": [
+          "9 David"
+        ],
+        "event_details": "David converts the penalty, PSG 2-2 Lille",
+        "score_change": "2-2"
+      },
+      {
+        "timestamp": "2:17",
+        "game_minute": "69'",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "players_involved": [
+          "7 Bamba",
+          "20 Angel Gomes"
+        ],
+        "event_details": "Bamba scores with assist from Angel Gomes, Lille takes the lead, PSG 2-3 Lille",
+        "score_change": "2-3"
+      },
+      {
+        "timestamp": "2:45",
+        "game_minute": "87'",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "players_involved": [
+          "7 Mbappé",
+          "14 Bernat"
+        ],
+        "event_details": "Mbappé scores with assist from Bernat, PSG 3-3 Lille",
+        "score_change": "3-3"
+      },
+      {
+        "timestamp": "3:04",
+        "game_minute": "90'+5",
+        "period": "Second Half",
+        "moment_type": "foul",
+        "players_involved": [
+          "30 Messi"
+        ],
+        "event_details": "Messi fouled just outside the box, free-kick awarded"
+      },
+      {
+        "timestamp": "3:13",
+        "game_minute": "90'+5",
+        "period": "Second Half",
+        "moment_type": "free_kick_goal",
+        "players_involved": [
+          "30 Messi"
+        ],
+        "event_details": "Messi scores a free-kick, PSG 4-3 Lille",
+        "score_change": "4-3"
+      }
+    ]
+  },
+  "players": [
+    {
+      "player_id": "99 Donnarumma",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "99 Donnarumma",
+        "team": "Paris Saint-Germain",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "29 Pembele",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "29 Pembele",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "4 Ramos",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "4 Ramos",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "3 Kimpembe",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "3 Kimpembe",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "25 Nuno Mendes",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "25 Nuno Mendes",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "17 Vitinha",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "17 Vitinha",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "6 Verratti",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "6 Verratti",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "8 Ruiz",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "8 Ruiz",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "30 Messi",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "30 Messi",
+        "team": "Paris Saint-Germain",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "7 Mbappé",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "7 Mbappé",
+        "team": "Paris Saint-Germain",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "10 Neymar",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "10 Neymar",
+        "team": "Paris Saint-Germain",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 50
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "14 Bernat",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "14 Bernat",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 40
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "28 Soler",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "28 Soler",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 10
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "31 Bitshiabu",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "31 Bitshiabu",
+        "team": "Paris Saint-Germain",
+        "position": "Defender",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 10
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "33 Zaïre-Emery",
+      "team": "Paris Saint-Germain",
+      "detection_info": {
+        "player_id": "33 Zaïre-Emery",
+        "team": "Paris Saint-Germain",
+        "position": "Midfielder",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 10
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "30 Chevalier",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "30 Chevalier",
+        "team": "LOSC Lille",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "18 Diakité",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "18 Diakité",
+        "team": "LOSC Lille",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "6 Fonte",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "6 Fonte",
+        "team": "LOSC Lille",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "3 Djalo",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "3 Djalo",
+        "team": "LOSC Lille",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "20 Angel Gomes",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "20 Angel Gomes",
+        "team": "LOSC Lille",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "21 Andre",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "21 Andre",
+        "team": "LOSC Lille",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "28 Andre Gomes",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "28 Andre Gomes",
+        "team": "LOSC Lille",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "10 Cabella",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "10 Cabella",
+        "team": "LOSC Lille",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "7 Bamba",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "7 Bamba",
+        "team": "LOSC Lille",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "22 Weah",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "22 Weah",
+        "team": "LOSC Lille",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "9 David",
+      "team": "LOSC Lille",
+      "detection_info": {
+        "player_id": "9 David",
+        "team": "LOSC Lille",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90
+      },
+      "detailed_analysis": {}
+    }
+  ]
+}

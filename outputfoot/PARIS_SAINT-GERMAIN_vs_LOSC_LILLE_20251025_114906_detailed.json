@@ -1,0 +1,703 @@
+{
+  "game_info": {
+    "video_structure": {
+      "team_a": "PARIS SAINT-GERMAIN",
+      "team_b": "LOSC LILLE",
+      "team_a_color": "Navy Blue",
+      "team_b_color": "White",
+      "match_type": "Ligue 1",
+      "total_duration_seconds": 231,
+      "periods_present": [
+        "First Half",
+        "Second Half"
+      ],
+      "game_time_range": "0:00-90:00+",
+      "initial_score": {
+        "team_a": 0,
+        "team_b": 0
+      },
+      "final_score": {
+        "team_a": 4,
+        "team_b": 3
+      }
+    },
+    "analysis_metadata": {},
+    "goals_scored": [
+      {
+        "timestamp": "0:29",
+        "game_minute": "12'",
+        "period": "First Half",
+        "scorer_jersey_number": "#7",
+        "scorer_name": "Bamba",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_jersey": null,
+        "assist_by_name": null,
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 0,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 1,
+          "team_b": 0
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "0:58",
+        "game_minute": "17'",
+        "period": "First Half",
+        "scorer_jersey_number": "#10",
+        "scorer_name": "Cabella",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_jersey": "#17",
+        "assist_by_name": "Vitinha",
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 1,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 0
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "1:25",
+        "game_minute": "24'",
+        "period": "First Half",
+        "scorer_jersey_number": "#18",
+        "scorer_name": "Diakité",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_jersey": "#28",
+        "assist_by_name": "Andre Gomes",
+        "goal_type": "header",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "is_winning_goal": false,
+        "body_part": "head",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "2:00",
+        "game_minute": "58'",
+        "period": "Second Half",
+        "scorer_jersey_number": "#9",
+        "scorer_name": "David",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_jersey": null,
+        "assist_by_name": null,
+        "goal_type": "penalty",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 2
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "2:17",
+        "game_minute": "69'",
+        "period": "Second Half",
+        "scorer_jersey_number": "#7",
+        "scorer_name": "Bamba",
+        "scoring_team": "LOSC LILLE",
+        "assist_by_jersey": "#28",
+        "assist_by_name": "Andre Gomes",
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 2
+        },
+        "score_after": {
+          "team_a": 2,
+          "team_b": 3
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "2:45",
+        "game_minute": "87'",
+        "period": "Second Half",
+        "scorer_jersey_number": "#7",
+        "scorer_name": "Bamba",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_jersey": null,
+        "assist_by_name": null,
+        "goal_type": "open_play",
+        "score_before": {
+          "team_a": 2,
+          "team_b": 3
+        },
+        "score_after": {
+          "team_a": 3,
+          "team_b": 3
+        },
+        "is_winning_goal": false,
+        "body_part": "right_foot",
+        "confidence_level": "high"
+      },
+      {
+        "timestamp": "3:13",
+        "game_minute": "90' + 5",
+        "period": "Second Half",
+        "scorer_jersey_number": "#30",
+        "scorer_name": "Chevalier",
+        "scoring_team": "PARIS SAINT-GERMAIN",
+        "assist_by_jersey": null,
+        "assist_by_name": null,
+        "goal_type": "free_kick",
+        "score_before": {
+          "team_a": 3,
+          "team_b": 3
+        },
+        "score_after": {
+          "team_a": 4,
+          "team_b": 3
+        },
+        "is_winning_goal": true,
+        "body_part": "left_foot",
+        "confidence_level": "high"
+      }
+    ],
+    "key_moments": [
+      {
+        "timestamp": "0:20-0:37",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "First goal of the match by Mbappe",
+        "current_score": {
+          "team_a": 1,
+          "team_b": 0
+        },
+        "key_players_involved": [
+          "#7 Mbappe"
+        ]
+      },
+      {
+        "timestamp": "0:49-1:04",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "PSG extends lead with Neymar's goal",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 0
+        },
+        "key_players_involved": [
+          "#10 Neymar",
+          "#17 Vitinha"
+        ]
+      },
+      {
+        "timestamp": "1:17-1:29",
+        "period": "First Half",
+        "moment_type": "goal",
+        "reason": "Lille pulls one back with Diakité's header",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "key_players_involved": [
+          "#18 Diakité",
+          "#28 Andre Gomes"
+        ]
+      },
+      {
+        "timestamp": "1:45-1:56",
+        "period": "Second Half",
+        "moment_type": "penalty_awarded",
+        "reason": "Verratti's foul leads to a penalty for Lille",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "key_players_involved": [
+          "#6 Verratti"
+        ]
+      },
+      {
+        "timestamp": "1:57-2:03",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "reason": "David converts penalty to equalize for Lille",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 2
+        },
+        "key_players_involved": [
+          "#9 David"
+        ]
+      },
+      {
+        "timestamp": "1:50",
+        "period": "Second Half",
+        "moment_type": "injury_substitution",
+        "reason": "Neymar goes off injured",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 1
+        },
+        "key_players_involved": [
+          "#10 Neymar"
+        ]
+      },
+      {
+        "timestamp": "2:11-2:20",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "reason": "Lille takes the lead with Bamba's goal",
+        "current_score": {
+          "team_a": 2,
+          "team_b": 3
+        },
+        "key_players_involved": [
+          "#7 Bamba",
+          "#28 Andre Gomes"
+        ]
+      },
+      {
+        "timestamp": "2:30-2:47",
+        "period": "Second Half",
+        "moment_type": "goal",
+        "reason": "Mbappe equalizes for PSG in the final minutes",
+        "current_score": {
+          "team_a": 3,
+          "team_b": 3
+        },
+        "key_players_involved": [
+          "#7 Mbappe"
+        ]
+      },
+      {
+        "timestamp": "2:59-3:16",
+        "period": "Second Half",
+        "moment_type": "high_pressure",
+        "reason": "Messi scores winning free-kick in added time",
+        "current_score": {
+          "team_a": 4,
+          "team_b": 3
+        },
+        "key_players_involved": [
+          "#30 Messi"
+        ]
+      }
+    ]
+  },
+  "players": [
+    {
+      "player_id": "#3",
+      "player_name": "Djalo",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#3",
+        "player_name": "Djalo",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#18",
+      "player_name": "Diakité",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#18",
+        "player_name": "Diakité",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#17",
+      "player_name": "Vitinha",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#17",
+        "player_name": "Vitinha",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 1,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#99",
+      "player_name": "Donnarumma",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#99",
+        "player_name": "Donnarumma",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#4",
+      "player_name": "Ramos",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#4",
+        "player_name": "Ramos",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#29",
+      "player_name": "Pembele",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#29",
+        "player_name": "Pembele",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#10",
+      "player_name": "Cabella",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#10",
+        "player_name": "Cabella",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#21",
+      "player_name": "Andre",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#21",
+        "player_name": "Andre",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#22",
+      "player_name": "Weah",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#22",
+        "player_name": "Weah",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#30",
+      "player_name": "Chevalier",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#30",
+        "player_name": "Chevalier",
+        "team": "LOSC LILLE",
+        "position": "Goalkeeper",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#7",
+      "player_name": "Bamba",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#7",
+        "player_name": "Bamba",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#9",
+      "player_name": "David",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#9",
+        "player_name": "David",
+        "team": "LOSC LILLE",
+        "position": "Forward",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 1,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#6",
+      "player_name": "Fonte",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#6",
+        "player_name": "Fonte",
+        "team": "LOSC LILLE",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#25",
+      "player_name": "Nuno Mendes",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#25",
+        "player_name": "Nuno Mendes",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#28",
+      "player_name": "Andre Gomes",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#28",
+        "player_name": "Andre Gomes",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 2,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#33",
+      "player_name": "Zaire-Emery",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#33",
+        "player_name": "Zaire-Emery",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 40,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#8",
+      "player_name": "Ruiz",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#8",
+        "player_name": "Ruiz",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#14",
+      "player_name": "Bernat",
+      "team": "PARIS SAINT-GERMAIN",
+      "detection_info": {
+        "player_id": "#14",
+        "player_name": "Bernat",
+        "team": "PARIS SAINT-GERMAIN",
+        "position": "Defender",
+        "visible_periods": [
+          "Second Half"
+        ],
+        "is_starter": false,
+        "estimated_minutes": 40,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    },
+    {
+      "player_id": "#20",
+      "player_name": "Angel Gomes",
+      "team": "LOSC LILLE",
+      "detection_info": {
+        "player_id": "#20",
+        "player_name": "Angel Gomes",
+        "team": "LOSC LILLE",
+        "position": "Midfielder",
+        "visible_periods": [
+          "First Half",
+          "Second Half"
+        ],
+        "is_starter": true,
+        "estimated_minutes": 90,
+        "goals_scored_count": 0,
+        "assists_count": 0,
+        "jersey_number_confidence": "high"
+      },
+      "detailed_analysis": {}
+    }
+  ]
+}

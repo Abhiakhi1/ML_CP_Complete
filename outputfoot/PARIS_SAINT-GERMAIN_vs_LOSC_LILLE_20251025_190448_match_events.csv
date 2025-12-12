@@ -1,0 +1,13 @@
+﻿timestamp,game_minute,event_type,team,player,details,score_after
+0:36,12',GOAL,PARIS SAINT-GERMAIN,Mbappé,open_play - right_foot,1-0
+0:58,17',GOAL,PARIS SAINT-GERMAIN,Neymar,open_play - right_foot,2-0
+1:25,24',GOAL,LOSC LILLE,Diakité,header - header,2-1
+1:45-2:10,55'-60',PRESSURE MOMENT,PARIS SAINT-GERMAIN,,penalty_situation (Intensity: 8/10),
+1:50,58',FOUL (YELLOW),PARIS SAINT-GERMAIN,Verratti,shirt_pull foul on Unknown Player,
+1:50,50',SUBSTITUTION,PARIS SAINT-GERMAIN,"Neymar OFF, Bernat ON",injury,
+1:59,58',GOAL,LOSC LILLE,David,penalty - right_foot,2-2
+2:17,69',GOAL,LOSC LILLE,Bamba,open_play - right_foot,2-3
+2:30-3:23,85'-90'+5,PRESSURE MOMENT,PARIS SAINT-GERMAIN,,late_game_drama (Intensity: 10/10),
+2:45,87',GOAL,PARIS SAINT-GERMAIN,Mbappé,open_play - left_foot,3-3
+3:05,90'+5,FOUL (YELLOW),LOSC LILLE,Unknown Player,professional foul on Messi,
+3:13,90'+5,GOAL,PARIS SAINT-GERMAIN,Messi,free_kick - left_foot,4-3

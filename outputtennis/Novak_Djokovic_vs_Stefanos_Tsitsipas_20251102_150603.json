@@ -1,0 +1,1017 @@
+{
+  "schema_version": "1.0.0",
+  "match_metadata": {
+    "match_id": "Novak_Djokovic_vs_Stefanos_Tsitsipas_20251102_150603",
+    "tournament": "Australian Open",
+    "round": "Exhibition",
+    "surface": "hard",
+    "venue": "Melbourne",
+    "date": null,
+    "duration_seconds": 660,
+    "match_type": "mixed_doubles"
+  },
+  "players": {
+    "player_1": {
+      "name": "Novak Djokovic",
+      "country": "SRB",
+      "ranking": null,
+      "seed": null,
+      "serves": "right",
+      "outfit": {
+        "colors": [
+          "blue",
+          "white"
+        ],
+        "style": "polo shirt and shorts"
+      }
+    },
+    "player_2": {
+      "name": "Stefanos Tsitsipas",
+      "country": "GRE",
+      "ranking": null,
+      "seed": null,
+      "serves": "right",
+      "outfit": {
+        "colors": [
+          "white",
+          "light green"
+        ],
+        "style": "polo shirt and shorts"
+      }
+    }
+  },
+  "match_result": {
+    "winner": null,
+    "score": [],
+    "sets_won": {
+      "player_1": 0,
+      "player_2": 0
+    },
+    "games_won": {
+      "player_1": 0,
+      "player_2": 0
+    },
+    "total_points": {
+      "player_1": 0,
+      "player_2": 0
+    }
+  },
+  "sets": [],
+  "points": [],
+  "events": {
+    "aces": [],
+    "double_faults": [],
+    "breaks_of_serve": [],
+    "momentum_shifts": [],
+    "pressure_points": [
+      {
+        "event_id": "pressure_1",
+        "timestamp": "04:07",
+        "set_number": 1,
+        "game_number": 1,
+        "point_type": "deuce",
+        "server": "player_2",
+        "pressure_level": 5,
+        "score_situation": "30-30",
+        "outcome": "returner_won",
+        "winner": "player_1",
+        "rally_length": null
+      },
+      {
+        "event_id": "pressure_2",
+        "timestamp": "05:34",
+        "set_number": 1,
+        "game_number": 1,
+        "point_type": "break_point",
+        "server": "player_1",
+        "pressure_level": 7,
+        "score_situation": "40-30",
+        "outcome": "server_won",
+        "winner": "player_1",
+        "rally_length": null
+      },
+      {
+        "event_id": "pressure_3",
+        "timestamp": "10:25",
+        "set_number": 1,
+        "game_number": 2,
+        "point_type": "break_point",
+        "server": "player_2",
+        "pressure_level": 7,
+        "score_situation": "30-40",
+        "outcome": "server_won",
+        "winner": "player_2",
+        "rally_length": null
+      },
+      {
+        "event_id": "pressure_4",
+        "timestamp": "10:50",
+        "set_number": 1,
+        "game_number": 2,
+        "point_type": "deuce",
+        "server": "player_2",
+        "pressure_level": 5,
+        "score_situation": "40-40",
+        "outcome": null,
+        "winner": null,
+        "rally_length": null
+      }
+    ],
+    "medical_timeouts": [],
+    "challenges": []
+  },
+  "statistics": {
+    "player_1": {
+      "serve": {
+        "first_serve_pct": null,
+        "first_serve_points_won_pct": null,
+        "second_serve_points_won_pct": null,
+        "aces": 0,
+        "double_faults": 0,
+        "service_games_played": 1,
+        "service_games_won": 1,
+        "break_points_faced": 1,
+        "break_points_saved": 1,
+        "service_points_won": 0,
+        "service_points_total": 0
+      },
+      "return": {
+        "first_serve_return_won_pct": null,
+        "second_serve_return_won_pct": null,
+        "break_points_converted": 1,
+        "break_points_opportunities": 1,
+        "return_games_played": 1,
+        "return_games_won": 1,
+        "return_points_won": 0,
+        "return_points_total": 0
+      },
+      "points": {
+        "total_points_won": 0,
+        "winners": 0,
+        "unforced_errors": 0,
+        "forced_errors": 0,
+        "net_points": 0,
+        "net_points_won": 0,
+        "baseline_points_won": 0
+      },
+      "performance": {
+        "avg_rally_length": 0.0,
+        "longest_rally": 0,
+        "fastest_serve_mph": null,
+        "avg_first_serve_speed_mph": null,
+        "avg_second_serve_speed_mph": null,
+        "dominance_ratio": 0.0
+      }
+    },
+    "player_2": {
+      "serve": {
+        "first_serve_pct": null,
+        "first_serve_points_won_pct": null,
+        "second_serve_points_won_pct": null,
+        "aces": 0,
+        "double_faults": 0,
+        "service_games_played": 1,
+        "service_games_won": 0,
+        "break_points_faced": 1,
+        "break_points_saved": 0,
+        "service_points_won": 0,
+        "service_points_total": 0
+      },
+      "return": {
+        "first_serve_return_won_pct": null,
+        "second_serve_return_won_pct": null,
+        "break_points_converted": 0,
+        "break_points_opportunities": 1,
+        "return_games_played": 1,
+        "return_games_won": 0,
+        "return_points_won": 0,
+        "return_points_total": 0
+      },
+      "points": {
+        "total_points_won": 0,
+        "winners": 0,
+        "unforced_errors": 0,
+        "forced_errors": 0,
+        "net_points": 0,
+        "net_points_won": 0,
+        "baseline_points_won": 0
+      },
+      "performance": {
+        "avg_rally_length": 0.0,
+        "longest_rally": 0,
+        "fastest_serve_mph": null,
+        "avg_first_serve_speed_mph": null,
+        "avg_second_serve_speed_mph": null,
+        "dominance_ratio": 0.0
+      }
+    },
+    "match_totals": {
+      "total_games": 0,
+      "total_points": 0,
+      "total_aces": 0,
+      "total_double_faults": 0,
+      "total_breaks": 0,
+      "total_pressure_points": 4,
+      "avg_pressure_level": 6.0,
+      "match_quality_rating": 6.0
+    }
+  },
+  "pressure_analysis": {
+    "player_1": {
+      "break_points": {
+        "faced": 1,
+        "saved": 1,
+        "save_pct": 100.0,
+        "conversion_pct": 0.0,
+        "composure_rating": 9.0
+      },
+      "crucial_points": {
+        "total": 2,
+        "won": 2,
+        "win_pct": 100.0,
+        "clutch_rating": 9.0
+      },
+      "set_points": {
+        "faced": 0,
+        "saved": 0,
+        "opportunities": 0,
+        "converted": 0
+      },
+      "match_points": {
+        "faced": 0,
+        "saved": 0,
+        "opportunities": 0,
+        "converted": 0
+      },
+      "tiebreaks": {
+        "played": 0,
+        "won": 0,
+        "points_won": 0,
+        "points_total": 0,
+        "tiebreak_rating": null
+      },
+      "momentum": {
+        "positive_swings": 1,
+        "negative_swings": 0,
+        "recovery_rating": 9.0,
+        "mental_strength": 9.0
+      }
+    },
+    "player_2": {
+      "break_points": {
+        "faced": 1,
+        "saved": 0,
+        "save_pct": 0.0,
+        "conversion_pct": 0.0,
+        "composure_rating": 8.0
+      },
+      "crucial_points": {
+        "total": 2,
+        "won": 0,
+        "win_pct": 0.0,
+        "clutch_rating": 6.0
+      },
+      "set_points": {
+        "faced": 0,
+        "saved": 0,
+        "opportunities": 0,
+        "converted": 0
+      },
+      "match_points": {
+        "faced": 0,
+        "saved": 0,
+        "opportunities": 0,
+        "converted": 0
+      },
+      "tiebreaks": {
+        "played": 0,
+        "won": 0,
+        "points_won": 0,
+        "points_total": 0,
+        "tiebreak_rating": null
+      },
+      "momentum": {
+        "positive_swings": 0,
+        "negative_swings": 1,
+        "recovery_rating": 8.0,
+        "mental_strength": 8.0
+      }
+    },
+    "key_moments": [
+      {
+        "timestamp": "04:08",
+        "set": 1,
+        "game": 1,
+        "description": "Score is 30-30 on Tsitsipas's serve. Players are engaged in lighthearted banter.",
+        "pressure_level": 5,
+        "outcome": "Not explicitly shown, but game continues.",
+        "impact": "routine"
+      },
+      {
+        "timestamp": "05:34",
+        "set": 1,
+        "game": 1,
+        "description": "Break point for Djokovic on Tsitsipas's serve. Djokovic wins the point, breaking Tsitsipas's serve.",
+        "pressure_level": 7,
+        "outcome": "Djokovic wins the point",
+        "impact": "momentum_shift"
+      },
+      {
+        "timestamp": "10:25",
+        "set": 1,
+        "game": 2,
+        "description": "Break point for Tsitsipas on Djokovic's serve. Djokovic wins the point, saving the break point.",
+        "pressure_level": 7,
+        "outcome": "Djokovic wins the point",
+        "impact": "momentum_shift"
+      }
+    ]
+  },
+  "analysis_metadata": {
+    "analyzed_at": "2025-11-02T15:06:03.351129",
+    "segments_analyzed": [
+      {
+        "start": "00:00",
+        "end": "00:22",
+        "priority": "high",
+        "reason": "Banter about switching sides and outfits between Sabalenka and Djokovic.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:22",
+        "end": "00:27",
+        "priority": "medium",
+        "reason": "Close-up of Sabalenka smiling during banter.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:30",
+        "end": "00:35",
+        "priority": "medium",
+        "reason": "Close-up of Sabalenka smiling and hitting a ball.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:35",
+        "end": "00:39",
+        "priority": "high",
+        "reason": "Sabalenka commenting on not dressing in black.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:41",
+        "end": "00:50",
+        "priority": "high",
+        "reason": "Banter between Djokovic and Sabalenka about outfits.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:50",
+        "end": "00:53",
+        "priority": "medium",
+        "reason": "Close-up of Djokovic smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:53",
+        "end": "00:57",
+        "priority": "medium",
+        "reason": "Close-up of Sakkari smiling and hitting a ball.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "00:57",
+        "end": "01:00",
+        "priority": "high",
+        "reason": "Sakkari commenting on struggling with forehands.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:05",
+        "end": "01:10",
+        "priority": "high",
+        "reason": "Sakkari asking to turn off the microphone.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:10",
+        "end": "01:15",
+        "priority": "medium",
+        "reason": "Djokovic laughing at Sakkari's comment.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:19",
+        "end": "01:25",
+        "priority": "high",
+        "reason": "Sakkari's slow serve and Djokovic's comment about her grunts.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:25",
+        "end": "01:28",
+        "priority": "medium",
+        "reason": "Djokovic laughing at Sakkari's comment.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:40",
+        "end": "01:43",
+        "priority": "medium",
+        "reason": "Close-up of Djokovic smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:43",
+        "end": "01:47",
+        "priority": "medium",
+        "reason": "Close-up of Sakkari smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "01:51",
+        "end": "01:55",
+        "priority": "high",
+        "reason": "Djokovic and Sakkari banter about being warmed up.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:11",
+        "end": "02:15",
+        "priority": "high",
+        "reason": "Sakkari and Tsitsipas high-fiving after a point.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:15",
+        "end": "02:19",
+        "priority": "medium",
+        "reason": "Djokovic and Sabalenka smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:23",
+        "end": "02:28",
+        "priority": "high",
+        "reason": "Sabalenka commenting on the 'longest 30 seconds ever'.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:28",
+        "end": "02:32",
+        "priority": "high",
+        "reason": "Djokovic asking to start the match, Sabalenka almost serving.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:32",
+        "end": "02:36",
+        "priority": "high",
+        "reason": "Tsitsipas and Djokovic high-fiving.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:36",
+        "end": "02:40",
+        "priority": "high",
+        "reason": "Djokovic hyping up the crowd.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:40",
+        "end": "02:45",
+        "priority": "high",
+        "reason": "Sabalenka talking about hitting hard for 30 seconds.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:45",
+        "end": "02:50",
+        "priority": "high",
+        "reason": "Djokovic reminding about microphones during tactics discussion.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "02:50",
+        "end": "02:55",
+        "priority": "high",
+        "reason": "Djokovic suggesting speaking Greek for tactics.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:05",
+        "end": "03:10",
+        "priority": "medium",
+        "reason": "Close-up of Djokovic smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:15",
+        "end": "03:20",
+        "priority": "high",
+        "reason": "Djokovic suggesting signals for tactics, Sabalenka's humorous response.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:25",
+        "end": "03:30",
+        "priority": "medium",
+        "reason": "Close-up of Sakkari smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:30",
+        "end": "03:35",
+        "priority": "high",
+        "reason": "Sakkari asking if they are playing with music.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:40",
+        "end": "03:45",
+        "priority": "high",
+        "reason": "Sabalenka commenting on having a 'beautiful view'.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:45",
+        "end": "03:50",
+        "priority": "medium",
+        "reason": "Djokovic bending to pick up his racket.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "03:50",
+        "end": "03:55",
+        "priority": "high",
+        "reason": "Sakkari commenting on her boyfriend not being happy with her hitting.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:07",
+        "end": "04:12",
+        "priority": "high",
+        "reason": "Sabalenka smiling and saying 'Oh yeah' after a point.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:12",
+        "end": "04:15",
+        "priority": "high",
+        "reason": "Djokovic suggesting they start playing.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:25",
+        "end": "04:30",
+        "priority": "high",
+        "reason": "Tsitsipas commenting on forgetting something.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:30",
+        "end": "04:35",
+        "priority": "high",
+        "reason": "Sabalenka joking about kangaroos playing tennis.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:35",
+        "end": "04:40",
+        "priority": "medium",
+        "reason": "Close-up of Tsitsipas smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:40",
+        "end": "04:45",
+        "priority": "high",
+        "reason": "Tsitsipas commenting on being 'greedy out here'.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:45",
+        "end": "04:50",
+        "priority": "medium",
+        "reason": "Close-up of Djokovic smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "04:55",
+        "end": "05:00",
+        "priority": "high",
+        "reason": "Sakkari smiling, Djokovic telling himself to 'focus'.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "05:00",
+        "end": "05:05",
+        "priority": "medium",
+        "reason": "Close-up of Djokovic smiling.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "05:25",
+        "end": "05:30",
+        "priority": "high",
+        "reason": "Djokovic commenting on his hand shaking.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "05:30",
+        "end": "05:35",
+        "priority": "high",
+        "reason": "Djokovic asking Sakkari if she's sure about hitting to Tsitsipas's backhand.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "05:35",
+        "end": "05:40",
+        "priority": "high",
+        "reason": "Tsitsipas commenting on being used to Sakkari's height.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "06:00",
+        "end": "06:05",
+        "priority": "high",
+        "reason": "Sakkari serving, Djokovic's humorous 'you, me' comment.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "06:05",
+        "end": "06:10",
+        "priority": "high",
+        "reason": "Djokovic telling Sakkari to 'switch' during a point.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "06:25",
+        "end": "06:30",
+        "priority": "high",
+        "reason": "Djokovic commenting on his age and not wanting to run as much.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "06:30",
+        "end": "06:35",
+        "priority": "high",
+        "reason": "Sabalenka complimenting Djokovic's play.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "06:35",
+        "end": "06:40",
+        "priority": "high",
+        "reason": "Sabalenka joking about Djokovic being faster at 50.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "07:00",
+        "end": "07:05",
+        "priority": "high",
+        "reason": "Tsitsipas and Sakkari high-fiving.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "07:10",
+        "end": "07:15",
+        "priority": "medium",
+        "reason": "Djokovic and Sabalenka at the net.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "07:30",
+        "end": "07:35",
+        "priority": "medium",
+        "reason": "Sabalenka kneeling at the net.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "07:35",
+        "end": "07:40",
+        "priority": "high",
+        "reason": "Djokovic commenting on Tsitsipas being a 'real gentleman'.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "07:40",
+        "end": "07:45",
+        "priority": "high",
+        "reason": "Sabalenka joking about not hitting a single ball.",
+        "set": 1,
+        "games": [
+          1
+        ]
+      },
+      {
+        "start": "08:05",
+        "end": "08:10",
+        "priority": "high",
+        "reason": "Sabalenka commenting on not agreeing to hit her partner.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:10",
+        "end": "08:15",
+        "priority": "high",
+        "reason": "Sabalenka joking about hitting her partner.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:15",
+        "end": "08:20",
+        "priority": "high",
+        "reason": "Djokovic taking responsibility for the missed shot.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:20",
+        "end": "08:25",
+        "priority": "high",
+        "reason": "Djokovic suggesting to move to the next point.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:25",
+        "end": "08:30",
+        "priority": "high",
+        "reason": "Djokovic commenting on the extreme nature of the shot.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:30",
+        "end": "08:35",
+        "priority": "high",
+        "reason": "Sakkari asking Tsitsipas to stand closer.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:35",
+        "end": "08:40",
+        "priority": "high",
+        "reason": "Tsitsipas asking if Sakkari has her helmet.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:45",
+        "end": "08:50",
+        "priority": "high",
+        "reason": "Djokovic joking about Wilson making shields.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "08:50",
+        "end": "08:55",
+        "priority": "medium",
+        "reason": "Close-up of Tsitsipas smiling.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "09:15",
+        "end": "09:20",
+        "priority": "medium",
+        "reason": "Close-up of Sabalenka smiling.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "09:20",
+        "end": "09:25",
+        "priority": "medium",
+        "reason": "Close-up of Sabalenka smiling.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "09:25",
+        "end": "09:30",
+        "priority": "medium",
+        "reason": "Djokovic and Sabalenka at the net.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "09:30",
+        "end": "09:35",
+        "priority": "medium",
+        "reason": "Close-up of Sakkari smiling.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "10:05",
+        "end": "10:10",
+        "priority": "high",
+        "reason": "Sakkari commenting on the serve, Djokovic saying 'no need'.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      },
+      {
+        "start": "10:25",
+        "end": "10:30",
+        "priority": "medium",
+        "reason": "Close-up of Sakkari smiling after saving a break point.",
+        "set": 1,
+        "games": [
+          2
+        ]
+      }
+    ],
+    "analysis_confidence": "medium",
+    "video_source": "vid6.mp4"
+  }
+}
